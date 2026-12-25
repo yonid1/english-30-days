@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Day } from '../lib/course'
-import { play, stop } from '../lib/player'
+import { play, SLOW_RATE, stop } from '../lib/player'
 import { markSentence } from '../lib/progress'
 import { dayHref, replaceHash } from '../lib/route'
 import { useStore } from '../lib/store'
 import { Recorder } from './Recorder'
-import { En, PlayButton } from './ui'
+import { En, PlayButton, SlowButton } from './ui'
 
 const PAUSE_SECONDS = 3
 const ROUNDS_TO_FINISH = 3
@@ -17,6 +17,7 @@ const second = () => new Promise((resolve) => setTimeout(resolve, 1000))
 export function SentenceTab({ day }: { day: Day }) {
   const { progress, today, update } = useStore()
   const { sentence } = day
+  const clip = { id: sentence.id, text: sentence.en }
   const [phase, setPhase] = useState<Phase>({ name: 'idle' })
   const [rounds, setRounds] = useState(0)
   const run = useRef(0)
@@ -31,13 +32,12 @@ export function SentenceTab({ day }: { day: Day }) {
 
   const finish = () => update((p) => markSentence(p, day.day, today))
 
-  const startLoop = async () => {
+  const startLoop = async (rate: number) => {
     const id = ++run.current
-    const { rate } = progress.settings
     setRounds(0)
     for (let round = 1; ; round++) {
       setPhase({ name: 'listen' })
-      const result = await play({ id: sentence.id, text: sentence.en }, rate)
+      const result = await play(clip, rate)
       if (run.current !== id) return
       if (result !== 'done') break
       for (let left = PAUSE_SECONDS; left > 0; left--) {
@@ -65,7 +65,12 @@ export function SentenceTab({ day }: { day: Day }) {
         <h2 className="sentence-en">
           <En>{sentence.en}</En>
         </h2>
-        {!active && <PlayButton clip={{ id: sentence.id, text: sentence.en }} large />}
+        {!active && (
+          <div className="play-stack">
+            <PlayButton clip={clip} large />
+            <SlowButton clip={clip} />
+          </div>
+        )}
       </div>
       <p className="card-he">{sentence.he}</p>
 
@@ -81,9 +86,20 @@ export function SentenceTab({ day }: { day: Day }) {
             </span>
           )}
         </p>
-        <button className="button" onClick={active ? stopLoop : startLoop}>
-          {active ? 'עצור' : 'התחל תרגול'}
-        </button>
+        {active ? (
+          <button className="button" onClick={stopLoop}>
+            עצור
+          </button>
+        ) : (
+          <div className="row">
+            <button className="button" onClick={() => startLoop(progress.settings.rate)}>
+              התחל תרגול
+            </button>
+            <button className="button button-quiet" onClick={() => startLoop(SLOW_RATE)}>
+              התחל לאט
+            </button>
+          </div>
+        )}
         {rounds > 0 && <p className="muted">{rounds === 1 ? 'חזרת פעם אחת' : `חזרת ${rounds} פעמים`}</p>}
       </section>
 

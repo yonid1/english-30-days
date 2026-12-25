@@ -2,7 +2,7 @@ import { days, starters } from '../lib/course'
 import { dayStatus, dueWords, streak } from '../lib/progress'
 import { dayHref } from '../lib/route'
 import { useStore } from '../lib/store'
-import { En, PlayButton } from './ui'
+import { En, PlayButton, SlowButton } from './ui'
 
 const streakText = (count: number) =>
   count === 0 ? 'עוד אין רצף' : count === 1 ? 'יום אחד ברצף' : `${count} ימים ברצף`
@@ -98,7 +98,10 @@ export function Home() {
         <ul className="starters">
           {starters.map((s) => (
             <li key={s.id}>
-              <PlayButton clip={{ id: s.id, text: s.en }} />
+              <div className="play-stack">
+                <PlayButton clip={{ id: s.id, text: s.en }} />
+                <SlowButton clip={{ id: s.id, text: s.en }} />
+              </div>
               <div>
                 <p>
                   <En>{s.en}</En>

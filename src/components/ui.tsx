@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { play, stop, usePlayer, type Clip } from '../lib/player'
+import { play, SLOW_RATE, stop, usePlayer, type Clip } from '../lib/player'
 import { useStore } from '../lib/store'
 
 const PATHS = {
@@ -16,9 +16,9 @@ function Icon({ name }: { name: keyof typeof PATHS }) {
 }
 
 export function PlayButton({ clip, large = false }: { clip: Clip; large?: boolean }) {
-  const { playing } = usePlayer()
+  const { playing, slow } = usePlayer()
   const { progress } = useStore()
-  const active = playing === clip.id
+  const active = playing === clip.id && !slow
   return (
     <button
       type="button"
@@ -27,6 +27,21 @@ export function PlayButton({ clip, large = false }: { clip: Clip; large?: boolea
       onClick={() => (active ? stop() : void play(clip, progress.settings.rate))}
     >
       <Icon name={active ? 'stop' : 'play'} />
+    </button>
+  )
+}
+
+export function SlowButton({ clip }: { clip: Clip }) {
+  const { playing, slow } = usePlayer()
+  const active = playing === clip.id && slow
+  return (
+    <button
+      type="button"
+      className="play play-slow"
+      aria-label={active ? 'עצור' : `השמע לאט: ${clip.text}`}
+      onClick={() => (active ? stop() : void play(clip, SLOW_RATE))}
+    >
+      {active ? <Icon name="stop" /> : 'לאט'}
     </button>
   )
 }

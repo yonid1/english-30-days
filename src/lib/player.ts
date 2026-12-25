@@ -8,14 +8,18 @@ export interface Clip {
   text: string
 }
 
+/** מהירות הכפתור "לאט". איטית יותר מכל מהירות שאפשר לבחור בהגדרות */
+export const SLOW_RATE = 0.65
+
 interface State {
   playing: string | null
+  slow: boolean
   failed: boolean
   /** כמה קובצי MP3 זמינים. אפס אומר שמשתמשים בקול של הדפדפן */
   ids: string[]
 }
 
-let state: State = { playing: null, failed: false, ids: [] }
+let state: State = { playing: null, slow: false, failed: false, ids: [] }
 let version = ''
 let available = new Set<string>()
 const listeners = new Set<() => void>()
@@ -74,7 +78,7 @@ export function play(clip: Clip, rate: number): Promise<PlayResult> {
       resolve(result)
     }
     finishCurrent = finish
-    setState({ playing: clip.id, failed: false })
+    setState({ playing: clip.id, slow: rate === SLOW_RATE, failed: false })
 
     const speak = () => {
       release()

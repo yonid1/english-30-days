@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Day } from '../lib/course'
-import { play } from '../lib/player'
+import { play, SLOW_RATE } from '../lib/player'
 import { finishQuiz } from '../lib/progress'
 import { buildQuiz, type Question } from '../lib/quiz'
 import { useStore } from '../lib/store'
@@ -16,7 +16,8 @@ export function QuizTab({ day }: { day: Day }) {
   const { progress, today, update } = useStore()
   const [round, setRound] = useState<Round | null>(null)
 
-  const playWord = ({ word }: Question) => void play({ id: word.id, text: word.say }, progress.settings.rate)
+  const playWord = ({ word }: Question, rate = progress.settings.rate) =>
+    void play({ id: word.id, text: word.say }, rate)
 
   const start = () => {
     const questions = buildQuiz(day.words, round?.questions.map((q) => q.word.id))
@@ -91,9 +92,14 @@ export function QuizTab({ day }: { day: Day }) {
       </div>
       <div className="quiz-play">
         {/* השם הנגיש לא מגלה את התשובה, ולכן אין כאן PlayButton */}
-        <button className="button button-quiet" onClick={() => playWord(question)}>
-          השמע שוב
-        </button>
+        <div className="row">
+          <button className="button button-quiet" onClick={() => playWord(question)}>
+            השמע שוב
+          </button>
+          <button className="button button-quiet" onClick={() => playWord(question, SLOW_RATE)}>
+            השמע לאט
+          </button>
+        </div>
         <p className="quiz-word" role="status">
           {answer && (
             <>

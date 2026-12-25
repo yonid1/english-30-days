@@ -3,7 +3,7 @@ import { exampleId, POS_LABEL, type Word } from '../lib/course'
 import { stop } from '../lib/player'
 import { addDays, rateWord, type Card } from '../lib/progress'
 import { useStore } from '../lib/store'
-import { En, PlayButton } from './ui'
+import { En, PlayButton, SlowButton } from './ui'
 
 function returnText(card: Card, today: string): string {
   if (card.due <= today) return 'מחכה לחזרה היום'
@@ -45,6 +45,8 @@ export function WordCards({ words, finished, startAtFirst = false }: Props) {
 
   const word = words[index]
   const card = progress.cards[word.id]
+  const wordClip = { id: word.id, text: word.say }
+  const exampleClip = { id: exampleId(word), text: word.example }
 
   const rate = (known: boolean) => {
     update((p) => rateWord(p, word.id, known, today))
@@ -64,11 +66,17 @@ export function WordCards({ words, finished, startAtFirst = false }: Props) {
         <h2>
           <En>{word.en}</En>
         </h2>
-        <PlayButton clip={{ id: word.id, text: word.say }} large />
+        <div className="play-stack">
+          <PlayButton clip={wordClip} large />
+          <SlowButton clip={wordClip} />
+        </div>
       </div>
 
       <div className="card-example">
-        <PlayButton clip={{ id: exampleId(word), text: word.example }} />
+        <div className="play-pair">
+          <PlayButton clip={exampleClip} />
+          <SlowButton clip={exampleClip} />
+        </div>
         <En>{word.example}</En>
       </div>
 
