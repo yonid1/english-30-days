@@ -1,0 +1,2830 @@
+{
+ "starters": [
+  {
+   "en": "Could you say that a bit more slowly?",
+   "he": "תוכל לומר את זה קצת יותר לאט?",
+   "tip": "Could you מתחברות לצליל שנשמע קרוב ל\"קוּדג'וּ\"."
+  },
+  {
+   "en": "I'm still getting used to speaking out loud.",
+   "he": "אני עדיין מתרגל לדבר בקול רם.",
+   "tip": "used to נשמע \"יוּסטֶה\". ה-t ב-out רכה ולא מודגשת."
+  },
+  {
+   "en": "Just give me a second to check.",
+   "he": "תן לי שנייה לבדוק.",
+   "tip": "בדיבור שוטף give me מתקצר ל\"גימי\"."
+  },
+  {
+   "en": "That makes a lot of sense, actually.",
+   "he": "זה דווקא מאוד הגיוני.",
+   "tip": "a lot of מתחבר ל\"אֶלאדֶב\": ה-t מתרככת, וה-f של of נשמעת v."
+  },
+  {
+   "en": "Let's take it one step at a time.",
+   "he": "בוא ניקח את זה צעד אחר צעד.",
+   "tip": "take it ו-at a זורמות יחד בלי עצירה ביניהן."
+  },
+  {
+   "en": "How would you usually say this in English?",
+   "he": "איך בדרך כלל אומרים את זה באנגלית?",
+   "tip": "ה-s ב-usually נהגית ז' רכה: \"יוּז'וּאֶלי\"."
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "titleHe": "היכרות ראשונה",
+   "titleEn": "Meeting people",
+   "sentence": {
+    "en": "Hi, I'm Dan. It's really nice to meet you.",
+    "he": "היי, אני דן. ממש נעים להכיר אותך.",
+    "tip": "meet you מתחבר ל\"מיצ'ו\".",
+    "grammar": "אחרי It's nice בא to ועוד פועל בצורת הבסיס: nice to meet, nice to see."
+   },
+   "words": [
+    {
+     "en": "introduce",
+     "pos": "v",
+     "he": "להציג (אדם)",
+     "tip": "אינ-טרו-דוּס, הדגש על ההברה האחרונה.",
+     "example": "Let me introduce my wife.",
+     "exampleHe": "תן לי להציג את אשתי."
+    },
+    {
+     "en": "name",
+     "pos": "n",
+     "he": "שם",
+     "tip": "ניים, תנועה ארוכה. ה-e בסוף לא נשמעת.",
+     "example": "What's your last name?",
+     "exampleHe": "מה שם המשפחה שלך?"
+    },
+    {
+     "en": "from",
+     "pos": "prep",
+     "he": "מ-, מאיפה",
+     "tip": "במשפט רגיל נחלש ל\"פרֶם\" קצר.",
+     "example": "I'm from a small town.",
+     "exampleHe": "אני מעיירה קטנה."
+    },
+    {
+     "en": "live",
+     "pos": "v",
+     "he": "לגור, לחיות",
+     "tip": "ליב, תנועה קצרה. לא לבלבל עם leave, שבה התנועה ארוכה.",
+     "example": "We live near the beach.",
+     "exampleHe": "אנחנו גרים ליד הים.",
+     "say": "to live"
+    },
+    {
+     "en": "pleasure",
+     "pos": "n",
+     "he": "עונג",
+     "tip": "פלֶזֶ'ר, ה-s נהגית ז' רכה.",
+     "example": "It's a pleasure to be here.",
+     "exampleHe": "תענוג להיות כאן."
+    },
+    {
+     "en": "stranger",
+     "pos": "n",
+     "he": "זר",
+     "tip": "סטרֵיינג'ר, הדגש בהתחלה.",
+     "example": "He was a complete stranger.",
+     "exampleHe": "הוא היה זר לגמרי."
+    },
+    {
+     "en": "nickname",
+     "pos": "n",
+     "he": "כינוי",
+     "tip": "ניקניים. ה-k השנייה היא חלק מ-nick, לא צליל נוסף.",
+     "example": "My nickname at school was Red.",
+     "exampleHe": "הכינוי שלי בבית הספר היה רד."
+    },
+    {
+     "en": "originally",
+     "pos": "adv",
+     "he": "במקור",
+     "tip": "אֶ-רי-ג'ֶ-נֶ-לי, הדגש על \"רי\".",
+     "example": "I'm originally from Haifa.",
+     "exampleHe": "אני במקור מחיפה."
+    },
+    {
+     "en": "married",
+     "pos": "adj",
+     "he": "נשוי",
+     "tip": "מֶריד. הסיומת ied נשמעת \"איד\" קצרה.",
+     "example": "They got married last year.",
+     "exampleHe": "הם התחתנו בשנה שעברה."
+    },
+    {
+     "en": "accent",
+     "pos": "n",
+     "he": "מבטא",
+     "tip": "אַקסֶנט, הדגש על ההברה הראשונה.",
+     "example": "I love your accent.",
+     "exampleHe": "אני אוהב את המבטא שלך."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "titleHe": "שגרת בוקר",
+   "titleEn": "Morning routine",
+   "sentence": {
+    "en": "I usually wake up at seven and make some coffee.",
+    "he": "אני בדרך כלל מתעורר בשבע ומכין קפה.",
+    "tip": "wake up מתחבר ל\"ווייקאפ\".",
+    "grammar": "usually בא לפני הפועל הראשי: I usually wake up."
+   },
+   "words": [
+    {
+     "en": "wake up",
+     "pos": "phr",
+     "he": "להתעורר",
+     "tip": "ווייק-אפ ברצף אחד, הדגש על up.",
+     "example": "What time do you wake up?",
+     "exampleHe": "באיזו שעה אתה מתעורר?"
+    },
+    {
+     "en": "alarm",
+     "pos": "n",
+     "he": "שעון מעורר, אזעקה",
+     "tip": "אֶלארם, הדגש על ההברה השנייה.",
+     "example": "My alarm didn't go off.",
+     "exampleHe": "השעון המעורר שלי לא צלצל."
+    },
+    {
+     "en": "brush",
+     "pos": "v",
+     "he": "לצחצח, להבריש",
+     "tip": "בראש, תנועה קצרה ו-sh ברורה.",
+     "example": "Brush your teeth before bed.",
+     "exampleHe": "צחצח שיניים לפני השינה."
+    },
+    {
+     "en": "shower",
+     "pos": "n",
+     "he": "מקלחת",
+     "tip": "שאוּאֶר, שתי הברות קצרות.",
+     "example": "I need a quick shower.",
+     "exampleHe": "אני צריך מקלחת מהירה."
+    },
+    {
+     "en": "breakfast",
+     "pos": "n",
+     "he": "ארוחת בוקר",
+     "tip": "ברֶקפֶסט. לא \"ברייק\", אף שכותבים break.",
+     "example": "I never skip breakfast.",
+     "exampleHe": "אני אף פעם לא מדלג על ארוחת בוקר."
+    },
+    {
+     "en": "get dressed",
+     "pos": "phr",
+     "he": "להתלבש",
+     "tip": "ה-ed נשמעת t: \"דרֶסט\".",
+     "example": "Get dressed, we're late.",
+     "exampleHe": "תתלבש, אנחנו מאחרים."
+    },
+    {
+     "en": "early",
+     "pos": "adv",
+     "he": "מוקדם",
+     "tip": "אֶרלי, ה-r אמריקאית ורכה.",
+     "example": "She gets up early every day.",
+     "exampleHe": "היא קמה מוקדם כל יום."
+    },
+    {
+     "en": "habit",
+     "pos": "n",
+     "he": "הרגל",
+     "tip": "הֶאבּיט, הדגש בהתחלה.",
+     "example": "Reading at night is a good habit.",
+     "exampleHe": "קריאה בלילה היא הרגל טוב."
+    },
+    {
+     "en": "hurry",
+     "pos": "v",
+     "he": "למהר",
+     "tip": "הֶרי, ה-h נשמעת בנשיפה.",
+     "example": "Hurry, the bus is coming.",
+     "exampleHe": "תמהר, האוטובוס מגיע."
+    },
+    {
+     "en": "leave",
+     "pos": "v",
+     "he": "לעזוב, לצאת",
+     "tip": "לִיב, תנועה ארוכה. השווה ל-live הקצרה.",
+     "example": "I leave home at eight.",
+     "exampleHe": "אני יוצא מהבית בשמונה."
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "titleHe": "הבית",
+   "titleEn": "At home",
+   "sentence": {
+    "en": "The kitchen is small, but there's a lot of light.",
+    "he": "המטבח קטן, אבל יש הרבה אור.",
+    "tip": "a lot of נשמע \"אֶלאדֶב\": ה-t מתרככת וה-f נשמעת v.",
+    "grammar": "There's הוא קיצור של there is, ומשמש לומר שמשהו קיים."
+   },
+   "words": [
+    {
+     "en": "kitchen",
+     "pos": "n",
+     "he": "מטבח",
+     "tip": "קיצֶ'ן, ה-t כמעט לא נשמעת.",
+     "example": "She's in the kitchen.",
+     "exampleHe": "היא במטבח."
+    },
+    {
+     "en": "ceiling",
+     "pos": "n",
+     "he": "תקרה",
+     "tip": "סִילינג. ה-c נשמעת s.",
+     "example": "The ceiling is very high.",
+     "exampleHe": "התקרה גבוהה מאוד."
+    },
+    {
+     "en": "furniture",
+     "pos": "n",
+     "he": "רהיטים",
+     "tip": "פֶרניצֶ'ר. אין צורת רבים עם s.",
+     "example": "We bought new furniture.",
+     "exampleHe": "קנינו רהיטים חדשים."
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj",
+     "he": "נוח",
+     "tip": "קאמפטֶבּל, רק שלוש הברות בדיבור.",
+     "example": "This sofa is so comfortable.",
+     "exampleHe": "הספה הזאת כל כך נוחה."
+    },
+    {
+     "en": "upstairs",
+     "pos": "adv",
+     "he": "בקומה למעלה",
+     "tip": "אפּ-סטֶרז, הדגש על stairs.",
+     "example": "The bedrooms are upstairs.",
+     "exampleHe": "חדרי השינה בקומה למעלה."
+    },
+    {
+     "en": "messy",
+     "pos": "adj",
+     "he": "מבולגן",
+     "tip": "מֶסי, הדגש בהתחלה.",
+     "example": "My room is always messy.",
+     "exampleHe": "החדר שלי תמיד מבולגן."
+    },
+    {
+     "en": "clean up",
+     "pos": "phr",
+     "he": "לנקות, לסדר",
+     "tip": "קלינאפּ ברצף אחד.",
+     "example": "Let's clean up after dinner.",
+     "exampleHe": "בוא ננקה אחרי ארוחת הערב."
+    },
+    {
+     "en": "drawer",
+     "pos": "n",
+     "he": "מגירה",
+     "tip": "דרוֹר, נשמעת כמעט כהברה אחת.",
+     "example": "The keys are in the drawer.",
+     "exampleHe": "המפתחות במגירה."
+    },
+    {
+     "en": "neighbor",
+     "pos": "n",
+     "he": "שכן",
+     "tip": "נֵייבֶּר. ה-gh אילמת.",
+     "example": "Our neighbor has two dogs.",
+     "exampleHe": "לשכן שלנו יש שני כלבים."
+    },
+    {
+     "en": "rent",
+     "pos": "n",
+     "he": "שכר דירה",
+     "tip": "רֶנט. גם פועל: לשכור.",
+     "example": "The rent went up again.",
+     "exampleHe": "שכר הדירה עלה שוב."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "titleHe": "משפחה",
+   "titleEn": "Family",
+   "sentence": {
+    "en": "I've got two brothers and a younger sister.",
+    "he": "יש לי שני אחים ואחות צעירה יותר.",
+    "tip": "got two: שתי ה-t מתחברות לאחת, \"גאטוּ\".",
+    "grammar": "I've got שווה במשמעות ל-I have, ונפוץ יותר בבריטניה."
+   },
+   "words": [
+    {
+     "en": "parents",
+     "pos": "n",
+     "he": "הורים",
+     "tip": "פֶּרֶנטס. לא לבלבל עם relatives, שהם קרובי משפחה.",
+     "example": "My parents live nearby.",
+     "exampleHe": "ההורים שלי גרים קרוב."
+    },
+    {
+     "en": "sibling",
+     "pos": "n",
+     "he": "אח או אחות",
+     "tip": "סיבּלינג, הדגש בהתחלה.",
+     "example": "Do you have any siblings?",
+     "exampleHe": "יש לך אחים או אחיות?"
+    },
+    {
+     "en": "daughter",
+     "pos": "n",
+     "he": "בת",
+     "tip": "דוֹטֶר. ה-gh אילמת, ה-t מתרככת.",
+     "example": "Their daughter is five.",
+     "exampleHe": "הבת שלהם בת חמש."
+    },
+    {
+     "en": "nephew",
+     "pos": "n",
+     "he": "אחיין",
+     "tip": "נֶפיוּ, ה-ph נשמעת f.",
+     "example": "My nephew loves football.",
+     "exampleHe": "האחיין שלי אוהב כדורגל."
+    },
+    {
+     "en": "cousin",
+     "pos": "n",
+     "he": "בן דוד, בת דודה",
+     "tip": "קאזֶן, ה-s נשמעת z.",
+     "example": "My cousin is visiting us.",
+     "exampleHe": "בת הדודה שלי מבקרת אצלנו."
+    },
+    {
+     "en": "raise",
+     "pos": "v",
+     "he": "לגדל (ילדים)",
+     "tip": "רֵייז, סיום בצליל z.",
+     "example": "They raised three kids.",
+     "exampleHe": "הם גידלו שלושה ילדים."
+    },
+    {
+     "en": "close",
+     "pos": "adj",
+     "he": "קרוב",
+     "tip": "קלוֹאוּס, ב-s. הפועל \"לסגור\" נשמע ב-z.",
+     "example": "We're a very close family.",
+     "exampleHe": "אנחנו משפחה קרובה מאוד.",
+     "say": "very close"
+    },
+    {
+     "en": "twins",
+     "pos": "n",
+     "he": "תאומים",
+     "tip": "טווינז, השפתיים מתעגלות ב-w.",
+     "example": "The twins look the same.",
+     "exampleHe": "התאומים נראים אותו דבר."
+    },
+    {
+     "en": "grow up",
+     "pos": "phr",
+     "he": "לגדול, להתבגר",
+     "tip": "גרוֹאאפּ, w קלה מחברת בין המילים.",
+     "example": "I grew up in a big city.",
+     "exampleHe": "גדלתי בעיר גדולה."
+    },
+    {
+     "en": "take after",
+     "pos": "phr",
+     "he": "להיות דומה ל (הורה)",
+     "tip": "טייקאפטֶר ברצף אחד.",
+     "example": "She takes after her mother.",
+     "exampleHe": "היא דומה לאמא שלה."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "titleHe": "אוכל ובישול",
+   "titleEn": "Food and cooking",
+   "sentence": {
+    "en": "Would you like something to eat before we go?",
+    "he": "תרצה משהו לאכול לפני שנלך?",
+    "tip": "Would you נשמע \"ווּדג'וּ\".",
+    "grammar": "Would you like מנומס יותר מ-Do you want."
+   },
+   "words": [
+    {
+     "en": "taste",
+     "pos": "v",
+     "he": "לטעום, להיות בעל טעם",
+     "tip": "טֵייסט, סיום st ברור.",
+     "example": "This soup tastes great.",
+     "exampleHe": "למרק הזה יש טעם נהדר."
+    },
+    {
+     "en": "vegetable",
+     "pos": "n",
+     "he": "ירק",
+     "tip": "וֶג'טֶבּל, שלוש הברות ולא ארבע.",
+     "example": "Eat your vegetables first.",
+     "exampleHe": "תאכל קודם את הירקות."
+    },
+    {
+     "en": "spicy",
+     "pos": "adj",
+     "he": "חריף",
+     "tip": "סְפּייסי. בלי \"אֶ\" לפני ה-s.",
+     "example": "Is this dish very spicy?",
+     "exampleHe": "המנה הזאת חריפה מאוד?"
+    },
+    {
+     "en": "recipe",
+     "pos": "n",
+     "he": "מתכון",
+     "tip": "רֶסֶפּי, שלוש הברות. ה-e האחרונה נשמעת.",
+     "example": "Can you send me the recipe?",
+     "exampleHe": "תוכל לשלוח לי את המתכון?"
+    },
+    {
+     "en": "boil",
+     "pos": "v",
+     "he": "להרתיח",
+     "tip": "בּוֹיל, הברה אחת.",
+     "example": "Boil the water first.",
+     "exampleHe": "הרתח קודם את המים."
+    },
+    {
+     "en": "fresh",
+     "pos": "adj",
+     "he": "טרי",
+     "tip": "פרֶש, sh ברורה בסוף.",
+     "example": "The bread is still fresh.",
+     "exampleHe": "הלחם עדיין טרי."
+    },
+    {
+     "en": "hungry",
+     "pos": "adj",
+     "he": "רעב",
+     "tip": "האנגרי. לא \"אנגרי\", שזה כועס.",
+     "example": "I'm not hungry yet.",
+     "exampleHe": "אני עוד לא רעב."
+    },
+    {
+     "en": "meal",
+     "pos": "n",
+     "he": "ארוחה",
+     "tip": "מִיל, תנועה ארוכה.",
+     "example": "That was a wonderful meal.",
+     "exampleHe": "זו הייתה ארוחה נפלאה."
+    },
+    {
+     "en": "knife",
+     "pos": "n",
+     "he": "סכין",
+     "tip": "נַייף, ה-k אילמת.",
+     "example": "Be careful with that knife.",
+     "exampleHe": "תיזהר עם הסכין הזאת."
+    },
+    {
+     "en": "leftovers",
+     "pos": "n",
+     "he": "שאריות אוכל",
+     "tip": "לֶפטוֹבֶרז, הדגש בהתחלה.",
+     "example": "We had leftovers for lunch.",
+     "exampleHe": "אכלנו שאריות לצהריים."
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "titleHe": "במסעדה",
+   "titleEn": "At a restaurant",
+   "sentence": {
+    "en": "Could we get the check, please?",
+    "he": "אפשר לקבל את החשבון, בבקשה?",
+    "tip": "get the: ה-t נבלעת לפני the.",
+    "grammar": "Could we get היא דרך מנומסת להזמין או לבקש."
+   },
+   "words": [
+    {
+     "en": "order",
+     "pos": "v",
+     "he": "להזמין (אוכל)",
+     "tip": "אוֹרדֶר, הדגש בהתחלה.",
+     "example": "Are you ready to order?",
+     "exampleHe": "אתם מוכנים להזמין?"
+    },
+    {
+     "en": "waiter",
+     "pos": "n",
+     "he": "מלצר",
+     "tip": "ווֵייטֶר, ה-t מתרככת לצליל קרוב ל-d.",
+     "example": "The waiter was very friendly.",
+     "exampleHe": "המלצר היה חביב מאוד."
+    },
+    {
+     "en": "menu",
+     "pos": "n",
+     "he": "תפריט",
+     "tip": "מֶניוּ, הדגש בהתחלה.",
+     "example": "Can I see the menu?",
+     "exampleHe": "אפשר לראות את התפריט?"
+    },
+    {
+     "en": "bill",
+     "pos": "n",
+     "he": "חשבון לתשלום",
+     "tip": "בּיל, תנועה קצרה. במסעדה באמריקה אומרים גם check.",
+     "example": "Let's split the bill.",
+     "exampleHe": "בוא נתחלק בחשבון."
+    },
+    {
+     "en": "dessert",
+     "pos": "n",
+     "he": "קינוח",
+     "tip": "דיזֶרט, הדגש בסוף. desert, מדבר, מודגש בהתחלה.",
+     "example": "Do you want dessert?",
+     "exampleHe": "אתה רוצה קינוח?"
+    },
+    {
+     "en": "book a table",
+     "pos": "phr",
+     "he": "להזמין שולחן",
+     "tip": "בּוּקֶ-טֵייבּל ברצף.",
+     "example": "I'd like to book a table for two.",
+     "exampleHe": "אני רוצה להזמין שולחן לשניים."
+    },
+    {
+     "en": "tip",
+     "pos": "n",
+     "he": "טיפ, תשר",
+     "tip": "טיפּ. גם \"עצה קצרה\".",
+     "example": "We left a good tip.",
+     "exampleHe": "השארנו טיפ טוב."
+    },
+    {
+     "en": "delicious",
+     "pos": "adj",
+     "he": "טעים מאוד",
+     "tip": "דֶלישֶס, ה-ci נשמעת sh.",
+     "example": "Everything was delicious.",
+     "exampleHe": "הכול היה טעים מאוד."
+    },
+    {
+     "en": "allergic",
+     "pos": "adj",
+     "he": "אלרגי",
+     "tip": "אֶלֶרג'יק, הדגש באמצע.",
+     "example": "I'm allergic to nuts.",
+     "exampleHe": "אני אלרגי לאגוזים."
+    },
+    {
+     "en": "recommend",
+     "pos": "v",
+     "he": "להמליץ",
+     "tip": "רֶקֶמֶנד, הדגש בסוף.",
+     "example": "What do you recommend?",
+     "exampleHe": "על מה אתה ממליץ?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "titleHe": "קניות",
+   "titleEn": "Shopping",
+   "sentence": {
+    "en": "I'm just looking, but thanks for asking.",
+    "he": "אני רק מסתכל, אבל תודה ששאלת.",
+    "tip": "just looking: ה-t של just כמעט נעלמת.",
+    "grammar": "אחרי מילת היחס for הפועל מקבל ing: thanks for asking."
+   },
+   "words": [
+    {
+     "en": "expensive",
+     "pos": "adj",
+     "he": "יקר",
+     "tip": "אֶקספֶּנסיב, הדגש באמצע.",
+     "example": "That jacket is too expensive.",
+     "exampleHe": "המעיל הזה יקר מדי."
+    },
+    {
+     "en": "cheap",
+     "pos": "adj",
+     "he": "זול",
+     "tip": "צִ'יפּ, תנועה ארוכה. chip הקצרה היא צ'יפ.",
+     "example": "I found a cheap ticket.",
+     "exampleHe": "מצאתי כרטיס זול."
+    },
+    {
+     "en": "try on",
+     "pos": "phr",
+     "he": "למדוד (בגד)",
+     "tip": "טרַיי-אוֹן, y קלה מחברת.",
+     "example": "Can I try on these jeans?",
+     "exampleHe": "אפשר למדוד את הג'ינס הזה?"
+    },
+    {
+     "en": "size",
+     "pos": "n",
+     "he": "מידה, גודל",
+     "tip": "סַייז, z בסוף.",
+     "example": "Do you have a bigger size?",
+     "exampleHe": "יש לכם מידה גדולה יותר?"
+    },
+    {
+     "en": "receipt",
+     "pos": "n",
+     "he": "קבלה",
+     "tip": "ריסִיט, ה-p אילמת.",
+     "example": "Keep the receipt, please.",
+     "exampleHe": "תשמור את הקבלה, בבקשה."
+    },
+    {
+     "en": "refund",
+     "pos": "n",
+     "he": "החזר כספי",
+     "tip": "רִיפאנד, הדגש בהתחלה כשם עצם.",
+     "example": "I'd like a refund.",
+     "exampleHe": "אני רוצה החזר כספי.",
+     "say": "a refund"
+    },
+    {
+     "en": "discount",
+     "pos": "n",
+     "he": "הנחה",
+     "tip": "דיסקַאוּנט, הדגש בהתחלה.",
+     "example": "Is there a student discount?",
+     "exampleHe": "יש הנחת סטודנט?"
+    },
+    {
+     "en": "afford",
+     "pos": "v",
+     "he": "להרשות לעצמו (כספית)",
+     "tip": "אֶפוֹרד, הדגש בסוף.",
+     "example": "We can't afford a new car.",
+     "exampleHe": "אנחנו לא יכולים להרשות לעצמנו רכב חדש."
+    },
+    {
+     "en": "sold out",
+     "pos": "phr",
+     "he": "אזל, נמכר כולו",
+     "tip": "סוֹלדאוט ברצף אחד.",
+     "example": "The show is sold out.",
+     "exampleHe": "הכרטיסים להופעה אזלו."
+    },
+    {
+     "en": "quality",
+     "pos": "n",
+     "he": "איכות",
+     "tip": "קוואלֶטי, ה-t מתרככת.",
+     "example": "The quality is really good.",
+     "exampleHe": "האיכות ממש טובה."
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "titleHe": "זמן ולוח שנה",
+   "titleEn": "Time and dates",
+   "sentence": {
+    "en": "Let's meet at half past six on Thursday.",
+    "he": "בוא ניפגש בשש וחצי ביום חמישי.",
+    "tip": "half past: ה-l אילמת, \"הָאף פָּסט\".",
+    "grammar": "at לפני שעה, on לפני יום, in לפני חודש או שנה."
+   },
+   "words": [
+    {
+     "en": "schedule",
+     "pos": "n",
+     "he": "לוח זמנים",
+     "tip": "סקֶג'וּל באמריקאית, שֶדיוּל בבריטית.",
+     "example": "My schedule is full today.",
+     "exampleHe": "לוח הזמנים שלי מלא היום."
+    },
+    {
+     "en": "quarter",
+     "pos": "n",
+     "he": "רבע",
+     "tip": "קווֹרטֶר, ה-t מתרככת.",
+     "example": "It's a quarter to nine.",
+     "exampleHe": "השעה רבע לתשע."
+    },
+    {
+     "en": "appointment",
+     "pos": "n",
+     "he": "תור, פגישה קבועה",
+     "tip": "אֶפּוֹינטמֶנט, הדגש על \"פוינט\".",
+     "example": "I have a dentist appointment.",
+     "exampleHe": "יש לי תור לרופא שיניים."
+    },
+    {
+     "en": "delay",
+     "pos": "n",
+     "he": "עיכוב",
+     "tip": "דילֵיי, הדגש בסוף.",
+     "example": "There's a short delay.",
+     "exampleHe": "יש עיכוב קצר."
+    },
+    {
+     "en": "weekend",
+     "pos": "n",
+     "he": "סוף שבוע",
+     "tip": "ווִיקֶנד. שים לב ל-w ולא v.",
+     "example": "Any plans for the weekend?",
+     "exampleHe": "יש תוכניות לסוף השבוע?"
+    },
+    {
+     "en": "recently",
+     "pos": "adv",
+     "he": "לאחרונה",
+     "tip": "רִיסֶנטלי, ה-t כמעט לא נשמעת.",
+     "example": "Have you seen him recently?",
+     "exampleHe": "ראית אותו לאחרונה?"
+    },
+    {
+     "en": "until",
+     "pos": "prep",
+     "he": "עד (זמן)",
+     "tip": "אֶנטיל, l אחת בסוף.",
+     "example": "I'm here until Friday.",
+     "exampleHe": "אני כאן עד יום שישי."
+    },
+    {
+     "en": "on time",
+     "pos": "phr",
+     "he": "בזמן, בדיוק",
+     "tip": "אוֹנטַיים ברצף אחד.",
+     "example": "The train arrived on time.",
+     "exampleHe": "הרכבת הגיעה בזמן."
+    },
+    {
+     "en": "twice",
+     "pos": "adv",
+     "he": "פעמיים",
+     "tip": "טווייס, הברה אחת.",
+     "example": "I go there twice a week.",
+     "exampleHe": "אני הולך לשם פעמיים בשבוע."
+    },
+    {
+     "en": "calendar",
+     "pos": "n",
+     "he": "לוח שנה, יומן",
+     "tip": "קֶאלֶנדֶר, הדגש בהתחלה.",
+     "example": "Add it to your calendar.",
+     "exampleHe": "תוסיף את זה ליומן שלך."
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "titleHe": "מזג אוויר",
+   "titleEn": "Weather",
+   "sentence": {
+    "en": "It looks like it's going to rain all day.",
+    "he": "נראה שיירד גשם כל היום.",
+    "tip": "going to בדיבור שוטף נשמע \"גוֹנֶה\".",
+    "grammar": "going to מתאר תחזית שיש לה סימנים עכשיו."
+   },
+   "words": [
+    {
+     "en": "weather",
+     "pos": "n",
+     "he": "מזג אוויר",
+     "tip": "ווֶדֶ'ר, th רכה עם הלשון בין השיניים.",
+     "example": "How's the weather there?",
+     "exampleHe": "איך מזג האוויר שם?"
+    },
+    {
+     "en": "sunny",
+     "pos": "adj",
+     "he": "שטוף שמש",
+     "tip": "סאני, כמו son עם y.",
+     "example": "It's sunny but cold.",
+     "exampleHe": "שמשי אבל קר."
+    },
+    {
+     "en": "storm",
+     "pos": "n",
+     "he": "סערה",
+     "tip": "סטוֹרם, בלי \"אֶ\" בהתחלה.",
+     "example": "The storm lasted all night.",
+     "exampleHe": "הסערה נמשכה כל הלילה."
+    },
+    {
+     "en": "umbrella",
+     "pos": "n",
+     "he": "מטרייה",
+     "tip": "אמבּרֶלֶה, הדגש על \"ברל\".",
+     "example": "Don't forget your umbrella.",
+     "exampleHe": "אל תשכח את המטרייה."
+    },
+    {
+     "en": "humid",
+     "pos": "adj",
+     "he": "לח",
+     "tip": "היוּמיד, הדגש בהתחלה.",
+     "example": "August is hot and humid.",
+     "exampleHe": "אוגוסט חם ולח."
+    },
+    {
+     "en": "freezing",
+     "pos": "adj",
+     "he": "קפוא, קר מאוד",
+     "tip": "פרִיזינג, z ברורה.",
+     "example": "It's freezing in here!",
+     "exampleHe": "קפוא כאן!"
+    },
+    {
+     "en": "forecast",
+     "pos": "n",
+     "he": "תחזית",
+     "tip": "פוֹרקאסט, הדגש בהתחלה.",
+     "example": "The forecast says snow.",
+     "exampleHe": "התחזית אומרת שלג."
+    },
+    {
+     "en": "cloudy",
+     "pos": "adj",
+     "he": "מעונן",
+     "tip": "קלַאוּדי, הדגש בהתחלה.",
+     "example": "It was cloudy this morning.",
+     "exampleHe": "היה מעונן הבוקר."
+    },
+    {
+     "en": "breeze",
+     "pos": "n",
+     "he": "רוח קלה, בריזה",
+     "tip": "בּרִיז, תנועה ארוכה.",
+     "example": "There's a nice breeze tonight.",
+     "exampleHe": "יש בריזה נעימה הערב."
+    },
+    {
+     "en": "temperature",
+     "pos": "n",
+     "he": "טמפרטורה",
+     "tip": "טֶמפּרֶצֶ'ר, לרוב שלוש הברות.",
+     "example": "The temperature dropped fast.",
+     "exampleHe": "הטמפרטורה ירדה מהר."
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "titleHe": "תחבורה",
+   "titleEn": "Getting around",
+   "sentence": {
+    "en": "Does this bus go to the city center?",
+    "he": "האוטובוס הזה מגיע למרכז העיר?",
+    "tip": "bus go: אל תוסיף תנועה בין ה-s ל-g.",
+    "grammar": "בשאלה עם Does הפועל חוזר לבסיס: go ולא goes."
+   },
+   "words": [
+    {
+     "en": "traffic",
+     "pos": "n",
+     "he": "תנועה, פקקים",
+     "tip": "טרֶאפיק. אין צורת רבים.",
+     "example": "We got stuck in traffic.",
+     "exampleHe": "נתקענו בפקק."
+    },
+    {
+     "en": "platform",
+     "pos": "n",
+     "he": "רציף",
+     "tip": "פּלֶאטפוֹרם, הדגש בהתחלה.",
+     "example": "Which platform is it?",
+     "exampleHe": "באיזה רציף זה?"
+    },
+    {
+     "en": "ticket",
+     "pos": "n",
+     "he": "כרטיס",
+     "tip": "טיקֶט, תנועות קצרות.",
+     "example": "I need a return ticket.",
+     "exampleHe": "אני צריך כרטיס הלוך ושוב."
+    },
+    {
+     "en": "miss",
+     "pos": "v",
+     "he": "לפספס, להתגעגע",
+     "tip": "מיס, קצר.",
+     "example": "Run, or we'll miss the train.",
+     "exampleHe": "רוץ, או שנפספס את הרכבת."
+    },
+    {
+     "en": "drive",
+     "pos": "v",
+     "he": "לנהוג",
+     "tip": "דרַייב, v בסוף.",
+     "example": "Can you drive tonight?",
+     "exampleHe": "תוכל לנהוג הערב?"
+    },
+    {
+     "en": "parking",
+     "pos": "n",
+     "he": "חניה",
+     "tip": "פּארקינג. לא אומרים a parking, אלא a parking spot.",
+     "example": "Parking is free on Sundays.",
+     "exampleHe": "החניה חינם בימי ראשון."
+    },
+    {
+     "en": "passenger",
+     "pos": "n",
+     "he": "נוסע",
+     "tip": "פֶּאסֶנג'ר, הדגש בהתחלה.",
+     "example": "All passengers must wear seat belts.",
+     "exampleHe": "כל הנוסעים חייבים לחגור חגורות."
+    },
+    {
+     "en": "get off",
+     "pos": "phr",
+     "he": "לרדת (מאוטובוס או רכבת)",
+     "tip": "גֶדוֹף, ה-t נשמעת d.",
+     "example": "We get off at the next stop.",
+     "exampleHe": "אנחנו יורדים בתחנה הבאה."
+    },
+    {
+     "en": "crowded",
+     "pos": "adj",
+     "he": "צפוף, עמוס",
+     "tip": "קרַאוּדיד, ה-ed נשמעת כהברה.",
+     "example": "The subway is always crowded.",
+     "exampleHe": "הרכבת התחתית תמיד צפופה."
+    },
+    {
+     "en": "fuel",
+     "pos": "n",
+     "he": "דלק",
+     "tip": "פיוּל, הברה אחת וחצי.",
+     "example": "We're low on fuel.",
+     "exampleHe": "נשאר לנו מעט דלק."
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "titleHe": "כיוונים בעיר",
+   "titleEn": "Directions",
+   "sentence": {
+    "en": "Go straight and take the second left.",
+    "he": "לך ישר ופנה בפנייה השנייה שמאלה.",
+    "tip": "straight and מתחבר ל\"סטרֵיידֶנד\".",
+    "grammar": "הוראות ניתנות בצורת הבסיס של הפועל: Go, Take, Turn."
+   },
+   "words": [
+    {
+     "en": "straight",
+     "pos": "adv",
+     "he": "ישר",
+     "tip": "סטרֵייט, ה-gh אילמת.",
+     "example": "Keep going straight.",
+     "exampleHe": "תמשיך ישר."
+    },
+    {
+     "en": "corner",
+     "pos": "n",
+     "he": "פינה",
+     "tip": "קוֹרנֶר, הדגש בהתחלה.",
+     "example": "The bank is on the corner.",
+     "exampleHe": "הבנק נמצא בפינה."
+    },
+    {
+     "en": "across",
+     "pos": "prep",
+     "he": "מעבר ל-, מול",
+     "tip": "אֶקרוֹס, הדגש בסוף.",
+     "example": "It's across the street.",
+     "exampleHe": "זה מעבר לרחוב."
+    },
+    {
+     "en": "block",
+     "pos": "n",
+     "he": "בלוק, גוש בניינים",
+     "tip": "בּלוֹק, קצר.",
+     "example": "It's two blocks away.",
+     "exampleHe": "זה במרחק שני בלוקים."
+    },
+    {
+     "en": "traffic light",
+     "pos": "phr",
+     "he": "רמזור",
+     "tip": "הדגש על traffic, ו-light חלש יותר.",
+     "example": "Turn right at the traffic light.",
+     "exampleHe": "פנה ימינה ברמזור."
+    },
+    {
+     "en": "bridge",
+     "pos": "n",
+     "he": "גשר",
+     "tip": "בּריג', הברה אחת.",
+     "example": "Walk over the bridge.",
+     "exampleHe": "לך מעל הגשר."
+    },
+    {
+     "en": "far",
+     "pos": "adj",
+     "he": "רחוק",
+     "tip": "פאר, תנועה פתוחה.",
+     "example": "Is it far from here?",
+     "exampleHe": "זה רחוק מכאן?"
+    },
+    {
+     "en": "get lost",
+     "pos": "phr",
+     "he": "ללכת לאיבוד",
+     "tip": "גֶט-לוֹסט, ה-t הראשונה נבלעת.",
+     "example": "We got lost in the old city.",
+     "exampleHe": "הלכנו לאיבוד בעיר העתיקה."
+    },
+    {
+     "en": "landmark",
+     "pos": "n",
+     "he": "ציון דרך, אתר מוכר",
+     "tip": "לֶאנדמארק, ה-d חלשה.",
+     "example": "The clock tower is a famous landmark.",
+     "exampleHe": "מגדל השעון הוא אתר מפורסם."
+    },
+    {
+     "en": "sign",
+     "pos": "n",
+     "he": "שלט",
+     "tip": "סַיין, ה-g אילמת.",
+     "example": "Follow the signs to the museum.",
+     "exampleHe": "עקוב אחרי השלטים למוזיאון."
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "titleHe": "עבודה",
+   "titleEn": "Work",
+   "sentence": {
+    "en": "I work for a small company that builds websites.",
+    "he": "אני עובד בחברה קטנה שבונה אתרים.",
+    "tip": "work for a: \"וורקפוֹרֶה\" ברצף.",
+    "grammar": "that מחבר תיאור לשם העצם שלפניו: a company that builds."
+   },
+   "words": [
+    {
+     "en": "employee",
+     "pos": "n",
+     "he": "עובד, שכיר",
+     "tip": "אֶמפּלוֹיִי, הדגש בסוף.",
+     "example": "We have fifty employees.",
+     "exampleHe": "יש לנו חמישים עובדים."
+    },
+    {
+     "en": "salary",
+     "pos": "n",
+     "he": "משכורת",
+     "tip": "סֶאלֶרי, הדגש בהתחלה.",
+     "example": "The salary is quite good.",
+     "exampleHe": "המשכורת די טובה."
+    },
+    {
+     "en": "hire",
+     "pos": "v",
+     "he": "לגייס לעבודה",
+     "tip": "הַיֶר, ה-h נשמעת.",
+     "example": "They hired two designers.",
+     "exampleHe": "הם גייסו שני מעצבים."
+    },
+    {
+     "en": "quit",
+     "pos": "v",
+     "he": "להתפטר, להפסיק",
+     "tip": "קוויט, קצר. לא quiet, שקט.",
+     "example": "He quit his job in May.",
+     "exampleHe": "הוא התפטר מהעבודה במאי."
+    },
+    {
+     "en": "experience",
+     "pos": "n",
+     "he": "ניסיון",
+     "tip": "אֶקספִּירִיאֶנס, הדגש על \"פיר\".",
+     "example": "Do you have any experience?",
+     "exampleHe": "יש לך ניסיון?"
+    },
+    {
+     "en": "career",
+     "pos": "n",
+     "he": "קריירה",
+     "tip": "קֶרִיר, הדגש בסוף.",
+     "example": "She changed careers at forty.",
+     "exampleHe": "היא החליפה קריירה בגיל ארבעים."
+    },
+    {
+     "en": "busy",
+     "pos": "adj",
+     "he": "עסוק",
+     "tip": "בּיזי, ה-u נשמעת i קצרה.",
+     "example": "I'm a bit busy right now.",
+     "exampleHe": "אני קצת עסוק כרגע."
+    },
+    {
+     "en": "colleague",
+     "pos": "n",
+     "he": "עמית לעבודה",
+     "tip": "קוֹלִיג, ה-ue בסוף אילמת.",
+     "example": "My colleagues are great.",
+     "exampleHe": "העמיתים שלי נהדרים."
+    },
+    {
+     "en": "promotion",
+     "pos": "n",
+     "he": "קידום",
+     "tip": "פּרֶמוֹשֶן, ה-tion נשמעת \"שֶן\".",
+     "example": "She got a promotion.",
+     "exampleHe": "היא קיבלה קידום."
+    },
+    {
+     "en": "day off",
+     "pos": "phr",
+     "he": "יום חופש",
+     "tip": "דֵיי-אוֹף, y קלה מחברת.",
+     "example": "Tomorrow is my day off.",
+     "exampleHe": "מחר יש לי יום חופש."
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "titleHe": "פגישות עבודה",
+   "titleEn": "Meetings",
+   "sentence": {
+    "en": "Can we move the meeting to tomorrow morning?",
+    "he": "אפשר להזיז את הפגישה למחר בבוקר?",
+    "tip": "meeting: ה-t מתרככת, \"מִידינג\".",
+    "grammar": "Can we ועוד פועל בסיס היא הצעה ישירה ומנומסת."
+   },
+   "words": [
+    {
+     "en": "agenda",
+     "pos": "n",
+     "he": "סדר יום",
+     "tip": "אֶג'ֶנדֶה, ה-g נשמעת ג'.",
+     "example": "What's on the agenda?",
+     "exampleHe": "מה על סדר היום?"
+    },
+    {
+     "en": "deadline",
+     "pos": "n",
+     "he": "מועד אחרון להגשה",
+     "tip": "דֶדליין, הדגש בהתחלה.",
+     "example": "The deadline is Monday.",
+     "exampleHe": "המועד האחרון הוא יום שני."
+    },
+    {
+     "en": "postpone",
+     "pos": "v",
+     "he": "לדחות (מועד)",
+     "tip": "פּוֹסטפּוֹאוּן, הדגש בסוף.",
+     "example": "They postponed the launch.",
+     "exampleHe": "הם דחו את ההשקה."
+    },
+    {
+     "en": "attend",
+     "pos": "v",
+     "he": "להשתתף, לנכוח",
+     "tip": "אֶטֶנד. בלי to: attend a meeting.",
+     "example": "Will you attend the meeting?",
+     "exampleHe": "תשתתף בפגישה?"
+    },
+    {
+     "en": "presentation",
+     "pos": "n",
+     "he": "מצגת, הרצאה",
+     "tip": "פּרֶזֶנטֵיישֶן, הדגש על \"טיי\".",
+     "example": "Her presentation was clear.",
+     "exampleHe": "המצגת שלה הייתה ברורה."
+    },
+    {
+     "en": "update",
+     "pos": "n",
+     "he": "עדכון",
+     "tip": "אפּדייט, כשם עצם הדגש בהתחלה.",
+     "example": "Any update on the project?",
+     "exampleHe": "יש עדכון על הפרויקט?"
+    },
+    {
+     "en": "agree",
+     "pos": "v",
+     "he": "להסכים",
+     "tip": "אֶגרִי. אומרים I agree, לא I am agree.",
+     "example": "I agree with you.",
+     "exampleHe": "אני מסכים איתך."
+    },
+    {
+     "en": "summary",
+     "pos": "n",
+     "he": "סיכום",
+     "tip": "סאמֶרי, נשמע כמו summery.",
+     "example": "Send me a short summary.",
+     "exampleHe": "שלח לי סיכום קצר."
+    },
+    {
+     "en": "feedback",
+     "pos": "n",
+     "he": "משוב",
+     "tip": "פִידבֶּק. אין צורת רבים.",
+     "example": "Thanks for the feedback.",
+     "exampleHe": "תודה על המשוב."
+    },
+    {
+     "en": "bring up",
+     "pos": "phr",
+     "he": "להעלות (נושא)",
+     "tip": "בּרינגאפּ, ה-g רכה.",
+     "example": "I want to bring up one issue.",
+     "exampleHe": "אני רוצה להעלות נושא אחד."
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "titleHe": "טלפון ומיילים",
+   "titleEn": "Calls and emails",
+   "sentence": {
+    "en": "I'll call you back in about ten minutes.",
+    "he": "אתקשר אליך בחזרה בעוד כעשר דקות.",
+    "tip": "call you back: הדגש על back.",
+    "grammar": "I'll משמש להחלטה או להבטחה ברגע הדיבור."
+   },
+   "words": [
+    {
+     "en": "answer",
+     "pos": "v",
+     "he": "לענות",
+     "tip": "אֶנסֶר, ה-w אילמת.",
+     "example": "Nobody answered the phone.",
+     "exampleHe": "אף אחד לא ענה לטלפון."
+    },
+    {
+     "en": "hang up",
+     "pos": "phr",
+     "he": "לנתק שיחה",
+     "tip": "הֶאנגאפּ ברצף אחד.",
+     "example": "Don't hang up, please.",
+     "exampleHe": "אל תנתק, בבקשה."
+    },
+    {
+     "en": "voicemail",
+     "pos": "n",
+     "he": "תא קולי",
+     "tip": "ווֹיסמייל, הדגש בהתחלה.",
+     "example": "I left you a voicemail.",
+     "exampleHe": "השארתי לך הודעה בתא הקולי."
+    },
+    {
+     "en": "reply",
+     "pos": "v",
+     "he": "להשיב",
+     "tip": "ריפּלַיי, הדגש בסוף.",
+     "example": "She hasn't replied yet.",
+     "exampleHe": "היא עוד לא השיבה."
+    },
+    {
+     "en": "attachment",
+     "pos": "n",
+     "he": "קובץ מצורף",
+     "tip": "אֶטֶאצ'מֶנט, הדגש באמצע.",
+     "example": "The attachment won't open.",
+     "exampleHe": "הקובץ המצורף לא נפתח."
+    },
+    {
+     "en": "forward",
+     "pos": "v",
+     "he": "להעביר הלאה (מייל)",
+     "tip": "פוֹרווֶרד, w ברורה.",
+     "example": "Can you forward me that email?",
+     "exampleHe": "תוכל להעביר לי את המייל הזה?"
+    },
+    {
+     "en": "available",
+     "pos": "adj",
+     "he": "זמין, פנוי",
+     "tip": "אֶוֵויילֶבּל, הדגש על \"ווי\".",
+     "example": "Are you available at noon?",
+     "exampleHe": "אתה פנוי בצהריים?"
+    },
+    {
+     "en": "urgent",
+     "pos": "adj",
+     "he": "דחוף",
+     "tip": "אֶרג'ֶנט, הדגש בהתחלה.",
+     "example": "Is it urgent?",
+     "exampleHe": "זה דחוף?"
+    },
+    {
+     "en": "message",
+     "pos": "n",
+     "he": "הודעה",
+     "tip": "מֶסיג', סיום \"איג'\" ולא \"אייג'\".",
+     "example": "I'll send you a message.",
+     "exampleHe": "אשלח לך הודעה."
+    },
+    {
+     "en": "signal",
+     "pos": "n",
+     "he": "קליטה, אות",
+     "tip": "סיגנֶל, הדגש בהתחלה.",
+     "example": "I have no signal here.",
+     "exampleHe": "אין לי קליטה כאן."
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "titleHe": "מחשבים וטכנולוגיה",
+   "titleEn": "Technology",
+   "sentence": {
+    "en": "My laptop keeps freezing every time I open it.",
+    "he": "המחשב הנייד שלי נתקע כל פעם שאני פותח אותו.",
+    "tip": "open it: \"אוֹפֶּנִיט\" ברצף.",
+    "grammar": "keep ועוד ing: משהו שקורה שוב ושוב."
+   },
+   "words": [
+    {
+     "en": "screen",
+     "pos": "n",
+     "he": "מסך",
+     "tip": "סקרִין, בלי \"אֶ\" בהתחלה.",
+     "example": "The screen is too bright.",
+     "exampleHe": "המסך בהיר מדי."
+    },
+    {
+     "en": "password",
+     "pos": "n",
+     "he": "סיסמה",
+     "tip": "פֶּאסווֶרד, הדגש בהתחלה.",
+     "example": "I forgot my password.",
+     "exampleHe": "שכחתי את הסיסמה."
+    },
+    {
+     "en": "download",
+     "pos": "v",
+     "he": "להוריד (קובץ)",
+     "tip": "דַאוּנלוֹאוּד, w נשמעת כחלק מ\"או\".",
+     "example": "Download the app first.",
+     "exampleHe": "תוריד קודם את האפליקציה."
+    },
+    {
+     "en": "device",
+     "pos": "n",
+     "he": "מכשיר",
+     "tip": "דיבַייס, הדגש בסוף.",
+     "example": "How many devices do you have?",
+     "exampleHe": "כמה מכשירים יש לך?"
+    },
+    {
+     "en": "battery",
+     "pos": "n",
+     "he": "סוללה",
+     "tip": "בֶּאטֶרי, ה-t מתרככת.",
+     "example": "My battery is almost dead.",
+     "exampleHe": "הסוללה שלי כמעט נגמרה."
+    },
+    {
+     "en": "charge",
+     "pos": "v",
+     "he": "להטעין, לחייב כספית",
+     "tip": "צ'ארג', הברה אחת.",
+     "example": "I need to charge my phone.",
+     "exampleHe": "אני צריך להטעין את הטלפון."
+    },
+    {
+     "en": "search",
+     "pos": "v",
+     "he": "לחפש",
+     "tip": "סֶרץ', ה-ea נשמעת \"אֶ\".",
+     "example": "Search for it online.",
+     "exampleHe": "חפש את זה באינטרנט."
+    },
+    {
+     "en": "backup",
+     "pos": "n",
+     "he": "גיבוי",
+     "tip": "בֶּאקאפּ. כפועל כותבים back up.",
+     "example": "Do you have a backup?",
+     "exampleHe": "יש לך גיבוי?"
+    },
+    {
+     "en": "crash",
+     "pos": "v",
+     "he": "לקרוס",
+     "tip": "קרֶאש, sh ברורה.",
+     "example": "The app crashed again.",
+     "exampleHe": "האפליקציה קרסה שוב."
+    },
+    {
+     "en": "wireless",
+     "pos": "adj",
+     "he": "אלחוטי",
+     "tip": "ווַיירלֶס, הדגש בהתחלה.",
+     "example": "These headphones are wireless.",
+     "exampleHe": "האוזניות האלה אלחוטיות."
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "titleHe": "בריאות ורופא",
+   "titleEn": "Health",
+   "sentence": {
+    "en": "I've had a headache since yesterday morning.",
+    "he": "יש לי כאב ראש מאתמול בבוקר.",
+    "tip": "had a: \"הֶאדֶה\" ברצף.",
+    "grammar": "have had ועוד since: מצב שהתחיל בעבר ונמשך עכשיו."
+   },
+   "words": [
+    {
+     "en": "headache",
+     "pos": "n",
+     "he": "כאב ראש",
+     "tip": "הֶדֵייק, ch נשמעת k.",
+     "example": "This noise gives me a headache.",
+     "exampleHe": "הרעש הזה עושה לי כאב ראש."
+    },
+    {
+     "en": "fever",
+     "pos": "n",
+     "he": "חום (מחלה)",
+     "tip": "פִיבֶר, תנועה ארוכה.",
+     "example": "He has a high fever.",
+     "exampleHe": "יש לו חום גבוה."
+    },
+    {
+     "en": "cough",
+     "pos": "v",
+     "he": "להשתעל",
+     "tip": "קוֹף, ה-gh נשמעת f.",
+     "example": "She coughed all night.",
+     "exampleHe": "היא השתעלה כל הלילה."
+    },
+    {
+     "en": "medicine",
+     "pos": "n",
+     "he": "תרופה",
+     "tip": "מֶדיסֶן, הדגש בהתחלה.",
+     "example": "Take this medicine twice a day.",
+     "exampleHe": "קח את התרופה הזאת פעמיים ביום."
+    },
+    {
+     "en": "prescription",
+     "pos": "n",
+     "he": "מרשם",
+     "tip": "פּריסקריפּשֶן, הדגש באמצע.",
+     "example": "You need a prescription for that.",
+     "exampleHe": "צריך מרשם בשביל זה."
+    },
+    {
+     "en": "hurt",
+     "pos": "v",
+     "he": "לכאוב, לפגוע",
+     "tip": "הֶרט. צורת העבר זהה.",
+     "example": "My back hurts.",
+     "exampleHe": "הגב שלי כואב."
+    },
+    {
+     "en": "sore",
+     "pos": "adj",
+     "he": "כואב, רגיש",
+     "tip": "סוֹר, הברה אחת.",
+     "example": "I have a sore throat.",
+     "exampleHe": "יש לי כאב גרון."
+    },
+    {
+     "en": "recover",
+     "pos": "v",
+     "he": "להחלים",
+     "tip": "ריקאבֶר, הדגש באמצע.",
+     "example": "He recovered quickly.",
+     "exampleHe": "הוא החלים מהר."
+    },
+    {
+     "en": "nurse",
+     "pos": "n",
+     "he": "אח או אחות (סיעוד)",
+     "tip": "נֶרס, r רכה.",
+     "example": "The nurse was very kind.",
+     "exampleHe": "האחות הייתה אדיבה מאוד."
+    },
+    {
+     "en": "emergency",
+     "pos": "n",
+     "he": "מקרה חירום",
+     "tip": "אימֶרג'ֶנסי, הדגש על \"מר\".",
+     "example": "Call me in an emergency.",
+     "exampleHe": "תתקשר אליי במקרה חירום."
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "titleHe": "גוף וכושר",
+   "titleEn": "Body and fitness",
+   "sentence": {
+    "en": "I try to work out at least three times a week.",
+    "he": "אני משתדל להתאמן לפחות שלוש פעמים בשבוע.",
+    "tip": "work out at: \"וורקאוּדֶט\" ברצף.",
+    "grammar": "אחרי try to בא פועל בסיס: try to work out."
+   },
+   "words": [
+    {
+     "en": "exercise",
+     "pos": "n",
+     "he": "התעמלות, תרגיל",
+     "tip": "אֶקסֶרסַייז, הדגש בהתחלה.",
+     "example": "Walking is good exercise.",
+     "exampleHe": "הליכה היא התעמלות טובה."
+    },
+    {
+     "en": "muscle",
+     "pos": "n",
+     "he": "שריר",
+     "tip": "מאסֶל, ה-c אילמת.",
+     "example": "Every muscle in my body hurts.",
+     "exampleHe": "כל שריר בגוף שלי כואב."
+    },
+    {
+     "en": "stretch",
+     "pos": "v",
+     "he": "להימתח",
+     "tip": "סטרֶץ', בלי \"אֶ\" בהתחלה.",
+     "example": "Stretch before you run.",
+     "exampleHe": "תימתח לפני שאתה רץ."
+    },
+    {
+     "en": "breathe",
+     "pos": "v",
+     "he": "לנשום",
+     "tip": "בּרִיד', th רכה. שם העצם breath נשמע \"ברֶת'\".",
+     "example": "Breathe slowly.",
+     "exampleHe": "נשום לאט."
+    },
+    {
+     "en": "shoulder",
+     "pos": "n",
+     "he": "כתף",
+     "tip": "שוֹלדֶר, ה-u לא נשמעת.",
+     "example": "My shoulder is stiff.",
+     "exampleHe": "הכתף שלי תפוסה."
+    },
+    {
+     "en": "knee",
+     "pos": "n",
+     "he": "ברך",
+     "tip": "נִי, ה-k אילמת.",
+     "example": "He hurt his knee skiing.",
+     "exampleHe": "הוא פגע בברך בסקי."
+    },
+    {
+     "en": "strength",
+     "pos": "n",
+     "he": "כוח",
+     "tip": "סטרֶנגת', סיום th בין השיניים.",
+     "example": "Swimming builds strength.",
+     "exampleHe": "שחייה בונה כוח."
+    },
+    {
+     "en": "weight",
+     "pos": "n",
+     "he": "משקל",
+     "tip": "ווֵייט, נשמע כמו wait.",
+     "example": "He lost a lot of weight.",
+     "exampleHe": "הוא ירד הרבה במשקל."
+    },
+    {
+     "en": "tired",
+     "pos": "adj",
+     "he": "עייף",
+     "tip": "טַיירד, הברה אחת וחצי.",
+     "example": "I'm too tired to cook.",
+     "exampleHe": "אני עייף מכדי לבשל."
+    },
+    {
+     "en": "healthy",
+     "pos": "adj",
+     "he": "בריא",
+     "tip": "הֶלת'י, th עם נשיפה.",
+     "example": "She eats healthy food.",
+     "exampleHe": "היא אוכלת אוכל בריא."
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "titleHe": "רגשות",
+   "titleEn": "Feelings",
+   "sentence": {
+    "en": "I was a little nervous, but now I feel fine.",
+    "he": "הייתי קצת לחוץ, אבל עכשיו אני מרגיש בסדר.",
+    "tip": "little: שתי ה-t מתרככות, \"לידֶל\".",
+    "grammar": "אחרי feel בא תואר: feel fine, feel tired."
+   },
+   "words": [
+    {
+     "en": "excited",
+     "pos": "adj",
+     "he": "נרגש",
+     "tip": "אֶקסַייטיד, ה-ed נשמעת כהברה.",
+     "example": "I'm so excited about the trip.",
+     "exampleHe": "אני כל כך נרגש לקראת הטיול."
+    },
+    {
+     "en": "nervous",
+     "pos": "adj",
+     "he": "לחוץ, מתוח",
+     "tip": "נֶרבֶס, הדגש בהתחלה.",
+     "example": "He gets nervous before exams.",
+     "exampleHe": "הוא נלחץ לפני מבחנים."
+    },
+    {
+     "en": "proud",
+     "pos": "adj",
+     "he": "גאה",
+     "tip": "פּרַאוּד, הברה אחת.",
+     "example": "I'm proud of you.",
+     "exampleHe": "אני גאה בך."
+    },
+    {
+     "en": "upset",
+     "pos": "adj",
+     "he": "נסער, עצוב",
+     "tip": "אפּסֶט, הדגש בסוף.",
+     "example": "Why are you upset?",
+     "exampleHe": "למה אתה נסער?"
+    },
+    {
+     "en": "lonely",
+     "pos": "adj",
+     "he": "בודד",
+     "tip": "לוֹאוּנלי. alone הוא \"לבד\" בלי הרגש.",
+     "example": "She felt lonely at first.",
+     "exampleHe": "היא הרגישה בודדה בהתחלה."
+    },
+    {
+     "en": "surprised",
+     "pos": "adj",
+     "he": "מופתע",
+     "tip": "סֶרפּרַייזד, ה-r הראשונה חלשה.",
+     "example": "I was surprised to see him.",
+     "exampleHe": "הופתעתי לראות אותו."
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj",
+     "he": "נבוך",
+     "tip": "אֶמבֶּרֶסט, ה-ed נשמעת t.",
+     "example": "I was so embarrassed.",
+     "exampleHe": "הייתי כל כך נבוך."
+    },
+    {
+     "en": "calm",
+     "pos": "adj",
+     "he": "רגוע",
+     "tip": "קאם, ה-l כמעט אילמת.",
+     "example": "Stay calm and listen.",
+     "exampleHe": "הישאר רגוע ותקשיב."
+    },
+    {
+     "en": "worry",
+     "pos": "v",
+     "he": "לדאוג",
+     "tip": "ווֶרי, w בעיגול שפתיים. לא very.",
+     "example": "Don't worry about it.",
+     "exampleHe": "אל תדאג לגבי זה."
+    },
+    {
+     "en": "cheer up",
+     "pos": "phr",
+     "he": "לעודד, להתעודד",
+     "tip": "צִ'ירֶפּ ברצף אחד.",
+     "example": "Cheer up, it's not that bad.",
+     "exampleHe": "תתעודד, זה לא כל כך נורא."
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "titleHe": "אופי ואנשים",
+   "titleEn": "Personality",
+   "sentence": {
+    "en": "She's one of the kindest people I know.",
+    "he": "היא אחת האנשים הכי טובי לב שאני מכיר.",
+    "tip": "one of the: \"וואנֶבדֶה\" ברצף.",
+    "grammar": "one of the תמיד עם צורת רבים אחריה: people."
+   },
+   "words": [
+    {
+     "en": "kind",
+     "pos": "adj",
+     "he": "טוב לב",
+     "tip": "קַיינד. גם \"סוג\": a kind of.",
+     "example": "That's very kind of you.",
+     "exampleHe": "זה מאוד אדיב מצידך."
+    },
+    {
+     "en": "honest",
+     "pos": "adj",
+     "he": "כן, ישר",
+     "tip": "אוֹנֶסט, ה-h אילמת.",
+     "example": "To be honest, I don't know.",
+     "exampleHe": "אם להיות כן, אני לא יודע."
+    },
+    {
+     "en": "shy",
+     "pos": "adj",
+     "he": "ביישן",
+     "tip": "שַיי, הברה אחת.",
+     "example": "He was shy as a child.",
+     "exampleHe": "הוא היה ביישן בילדותו."
+    },
+    {
+     "en": "patient",
+     "pos": "adj",
+     "he": "סבלני",
+     "tip": "פֵּיישֶנט, ה-ti נשמעת sh.",
+     "example": "Be patient with yourself.",
+     "exampleHe": "תהיה סבלני עם עצמך."
+    },
+    {
+     "en": "lazy",
+     "pos": "adj",
+     "he": "עצלן",
+     "tip": "לֵייזי, z ברורה.",
+     "example": "I feel lazy today.",
+     "exampleHe": "אני מרגיש עצלן היום."
+    },
+    {
+     "en": "reliable",
+     "pos": "adj",
+     "he": "אמין",
+     "tip": "רילַייאֶבּל, הדגש על \"ליי\".",
+     "example": "We need someone reliable.",
+     "exampleHe": "אנחנו צריכים מישהו אמין."
+    },
+    {
+     "en": "stubborn",
+     "pos": "adj",
+     "he": "עקשן",
+     "tip": "סטאבֶּרן, הדגש בהתחלה.",
+     "example": "My dad is really stubborn.",
+     "exampleHe": "אבא שלי ממש עקשן."
+    },
+    {
+     "en": "generous",
+     "pos": "adj",
+     "he": "נדיב",
+     "tip": "ג'ֶנֶרֶס, הדגש בהתחלה.",
+     "example": "It was a generous gift.",
+     "exampleHe": "זו הייתה מתנה נדיבה."
+    },
+    {
+     "en": "confident",
+     "pos": "adj",
+     "he": "בטוח בעצמו",
+     "tip": "קוֹנפידֶנט, הדגש בהתחלה.",
+     "example": "You sound more confident now.",
+     "exampleHe": "אתה נשמע יותר בטוח בעצמך עכשיו."
+    },
+    {
+     "en": "funny",
+     "pos": "adj",
+     "he": "מצחיק",
+     "tip": "פאני, תנועה קצרה.",
+     "example": "He's smart and funny.",
+     "exampleHe": "הוא חכם ומצחיק."
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "titleHe": "חברים ובילויים",
+   "titleEn": "Friends and free time",
+   "sentence": {
+    "en": "Do you feel like watching a movie tonight?",
+    "he": "בא לך לראות סרט הערב?",
+    "tip": "Do you נחלש ל\"דֶיֶה\" בדיבור מהיר.",
+    "grammar": "feel like ועוד ing פירושו \"בא לי\": feel like watching."
+   },
+   "words": [
+    {
+     "en": "hang out",
+     "pos": "phr",
+     "he": "לבלות יחד",
+     "tip": "הֶאנגַאוּט ברצף אחד.",
+     "example": "We hang out on Fridays.",
+     "exampleHe": "אנחנו מבלים יחד בימי שישי."
+    },
+    {
+     "en": "invite",
+     "pos": "v",
+     "he": "להזמין (אדם)",
+     "tip": "אינווַייט, הדגש בסוף.",
+     "example": "She invited us to dinner.",
+     "exampleHe": "היא הזמינה אותנו לארוחת ערב."
+    },
+    {
+     "en": "party",
+     "pos": "n",
+     "he": "מסיבה",
+     "tip": "פּארטי, ה-t מתרככת.",
+     "example": "The party starts at nine.",
+     "exampleHe": "המסיבה מתחילה בתשע."
+    },
+    {
+     "en": "fun",
+     "pos": "n",
+     "he": "כיף",
+     "tip": "פאן. אומרים It was fun, ולא funny.",
+     "example": "We had so much fun.",
+     "exampleHe": "היה לנו כל כך כיף."
+    },
+    {
+     "en": "hobby",
+     "pos": "n",
+     "he": "תחביב",
+     "tip": "הוֹבּי, ה-h נשמעת.",
+     "example": "Photography is my hobby.",
+     "exampleHe": "צילום הוא התחביב שלי."
+    },
+    {
+     "en": "bored",
+     "pos": "adj",
+     "he": "משועמם",
+     "tip": "בּוֹרד. boring הוא \"משעמם\".",
+     "example": "The kids are bored.",
+     "exampleHe": "הילדים משועממים."
+    },
+    {
+     "en": "join",
+     "pos": "v",
+     "he": "להצטרף",
+     "tip": "ג'וֹין. בלי to: join us.",
+     "example": "Do you want to join us?",
+     "exampleHe": "אתה רוצה להצטרף אלינו?"
+    },
+    {
+     "en": "concert",
+     "pos": "n",
+     "he": "הופעה, קונצרט",
+     "tip": "קוֹנסֶרט, הדגש בהתחלה.",
+     "example": "The concert was amazing.",
+     "exampleHe": "ההופעה הייתה מדהימה."
+    },
+    {
+     "en": "relax",
+     "pos": "v",
+     "he": "להירגע, לנוח",
+     "tip": "רילֶאקס, הדגש בסוף.",
+     "example": "I just want to relax.",
+     "exampleHe": "אני רק רוצה לנוח."
+    },
+    {
+     "en": "celebrate",
+     "pos": "v",
+     "he": "לחגוג",
+     "tip": "סֶלֶבּרייט, הדגש בהתחלה.",
+     "example": "Let's celebrate your new job.",
+     "exampleHe": "בוא נחגוג את העבודה החדשה שלך."
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "titleHe": "בשדה התעופה",
+   "titleEn": "At the airport",
+   "sentence": {
+    "en": "What time does the flight to London leave?",
+    "he": "באיזו שעה יוצאת הטיסה ללונדון?",
+    "tip": "What time: שתי ה-t מתחברות לאחת.",
+    "grammar": "לוחות זמנים קבועים נאמרים בהווה פשוט: the flight leaves."
+   },
+   "words": [
+    {
+     "en": "flight",
+     "pos": "n",
+     "he": "טיסה",
+     "tip": "פלַייט, ה-gh אילמת.",
+     "example": "Our flight was canceled.",
+     "exampleHe": "הטיסה שלנו בוטלה."
+    },
+    {
+     "en": "luggage",
+     "pos": "n",
+     "he": "מזוודות, מטען",
+     "tip": "לאגיג'. אין צורת רבים.",
+     "example": "My luggage never arrived.",
+     "exampleHe": "המזוודות שלי לא הגיעו."
+    },
+    {
+     "en": "passport",
+     "pos": "n",
+     "he": "דרכון",
+     "tip": "פֶּאספּוֹרט, הדגש בהתחלה.",
+     "example": "Can I see your passport?",
+     "exampleHe": "אפשר לראות את הדרכון שלך?"
+    },
+    {
+     "en": "boarding pass",
+     "pos": "phr",
+     "he": "כרטיס עלייה למטוס",
+     "tip": "הדגש על boarding.",
+     "example": "Have your boarding pass ready.",
+     "exampleHe": "הכינו את כרטיס העלייה למטוס."
+    },
+    {
+     "en": "gate",
+     "pos": "n",
+     "he": "שער",
+     "tip": "גֵייט, הברה אחת.",
+     "example": "The gate closes at ten.",
+     "exampleHe": "השער נסגר בעשר."
+    },
+    {
+     "en": "abroad",
+     "pos": "adv",
+     "he": "בחו\"ל, לחו\"ל",
+     "tip": "אֶבּרוֹד, הדגש בסוף.",
+     "example": "Have you ever lived abroad?",
+     "exampleHe": "גרת פעם בחו\"ל?"
+    },
+    {
+     "en": "customs",
+     "pos": "n",
+     "he": "מכס",
+     "tip": "קאסטֶמז, z בסוף.",
+     "example": "We went through customs quickly.",
+     "exampleHe": "עברנו במכס מהר."
+    },
+    {
+     "en": "land",
+     "pos": "v",
+     "he": "לנחות",
+     "tip": "לֶאנד, d בסוף.",
+     "example": "We land at midnight.",
+     "exampleHe": "אנחנו נוחתים בחצות."
+    },
+    {
+     "en": "take off",
+     "pos": "phr",
+     "he": "להמריא",
+     "tip": "טייקוֹף ברצף. גם \"להוריד בגד\".",
+     "example": "The plane took off late.",
+     "exampleHe": "המטוס המריא באיחור."
+    },
+    {
+     "en": "seat",
+     "pos": "n",
+     "he": "מושב",
+     "tip": "סִיט, תנועה ארוכה. sit הקצרה היא \"לשבת\".",
+     "example": "I'd like a window seat.",
+     "exampleHe": "אני רוצה מושב ליד החלון."
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "titleHe": "במלון",
+   "titleEn": "At a hotel",
+   "sentence": {
+    "en": "I have a reservation under the name Cohen.",
+    "he": "יש לי הזמנה על שם כהן.",
+    "tip": "have a: \"הֶאבֶה\" ברצף.",
+    "grammar": "under the name הוא הביטוי הקבוע ל\"על שם\"."
+   },
+   "words": [
+    {
+     "en": "reservation",
+     "pos": "n",
+     "he": "הזמנה (מקום)",
+     "tip": "רֶזֶרבֵיישֶן, הדגש על \"ביי\".",
+     "example": "I'd like to cancel my reservation.",
+     "exampleHe": "אני רוצה לבטל את ההזמנה שלי."
+    },
+    {
+     "en": "check in",
+     "pos": "phr",
+     "he": "להירשם בכניסה",
+     "tip": "צֶ'קין ברצף אחד.",
+     "example": "We can check in after three.",
+     "exampleHe": "אפשר לעשות צ'ק-אין אחרי שלוש."
+    },
+    {
+     "en": "towel",
+     "pos": "n",
+     "he": "מגבת",
+     "tip": "טַאוּאֶל, שתי הברות קצרות.",
+     "example": "Could we have extra towels?",
+     "exampleHe": "אפשר לקבל מגבות נוספות?"
+    },
+    {
+     "en": "view",
+     "pos": "n",
+     "he": "נוף",
+     "tip": "ויוּ, v ברורה.",
+     "example": "The room has a sea view.",
+     "exampleHe": "לחדר יש נוף לים."
+    },
+    {
+     "en": "floor",
+     "pos": "n",
+     "he": "קומה, רצפה",
+     "tip": "פלוֹר, הברה אחת.",
+     "example": "We're on the fifth floor.",
+     "exampleHe": "אנחנו בקומה החמישית."
+    },
+    {
+     "en": "elevator",
+     "pos": "n",
+     "he": "מעלית",
+     "tip": "אֶלֶווייטֶר. בבריטית: lift.",
+     "example": "The elevator is out of order.",
+     "exampleHe": "המעלית מקולקלת."
+    },
+    {
+     "en": "noisy",
+     "pos": "adj",
+     "he": "רועש",
+     "tip": "נוֹיזי, z באמצע.",
+     "example": "The street is noisy at night.",
+     "exampleHe": "הרחוב רועש בלילה."
+    },
+    {
+     "en": "stay",
+     "pos": "v",
+     "he": "להישאר, להתארח",
+     "tip": "סטֵיי, בלי \"אֶ\" בהתחלה.",
+     "example": "We stayed for three nights.",
+     "exampleHe": "התארחנו שלושה לילות."
+    },
+    {
+     "en": "included",
+     "pos": "adj",
+     "he": "כלול",
+     "tip": "אינקלוּדיד, ה-ed נשמעת כהברה.",
+     "example": "Is breakfast included?",
+     "exampleHe": "ארוחת הבוקר כלולה?"
+    },
+    {
+     "en": "complain",
+     "pos": "v",
+     "he": "להתלונן",
+     "tip": "קֶמפּלֵיין, הדגש בסוף.",
+     "example": "I don't like to complain.",
+     "exampleHe": "אני לא אוהב להתלונן."
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "titleHe": "כסף ובנק",
+   "titleEn": "Money",
+   "sentence": {
+    "en": "I'm trying to save some money for a new car.",
+    "he": "אני מנסה לחסוך קצת כסף לרכב חדש.",
+    "tip": "trying to: \"טרַיינגטֶה\", to נחלש.",
+    "grammar": "I'm trying מתאר תהליך שקורה בתקופה הזאת."
+   },
+   "words": [
+    {
+     "en": "cash",
+     "pos": "n",
+     "he": "מזומן",
+     "tip": "קֶאש, sh בסוף.",
+     "example": "Do you take cash?",
+     "exampleHe": "אתם מקבלים מזומן?"
+    },
+    {
+     "en": "save",
+     "pos": "v",
+     "he": "לחסוך, לשמור",
+     "tip": "סֵייב, v בסוף.",
+     "example": "We save a little every month.",
+     "exampleHe": "אנחנו חוסכים קצת כל חודש."
+    },
+    {
+     "en": "spend",
+     "pos": "v",
+     "he": "להוציא (כסף), לבלות (זמן)",
+     "tip": "סְפֶּנד. העבר: spent.",
+     "example": "I spent too much this week.",
+     "exampleHe": "הוצאתי יותר מדי השבוע."
+    },
+    {
+     "en": "borrow",
+     "pos": "v",
+     "he": "ללוות, לשאול",
+     "tip": "בּוֹרוֹאוּ. borrow מקבלים, lend נותנים.",
+     "example": "Can I borrow your pen?",
+     "exampleHe": "אפשר לשאול את העט שלך?"
+    },
+    {
+     "en": "lend",
+     "pos": "v",
+     "he": "להלוות",
+     "tip": "לֶנד. העבר: lent.",
+     "example": "Could you lend me ten dollars?",
+     "exampleHe": "תוכל להלוות לי עשרה דולר?"
+    },
+    {
+     "en": "owe",
+     "pos": "v",
+     "he": "להיות חייב (כסף)",
+     "tip": "אוֹאוּ, כמו האות O.",
+     "example": "How much do I owe you?",
+     "exampleHe": "כמה אני חייב לך?"
+    },
+    {
+     "en": "account",
+     "pos": "n",
+     "he": "חשבון (בנק, משתמש)",
+     "tip": "אֶקַאוּנט, הדגש בסוף.",
+     "example": "I opened a savings account.",
+     "exampleHe": "פתחתי חשבון חיסכון."
+    },
+    {
+     "en": "debt",
+     "pos": "n",
+     "he": "חוב",
+     "tip": "דֶט, ה-b אילמת.",
+     "example": "He finally paid off his debt.",
+     "exampleHe": "הוא סוף סוף סילק את החוב."
+    },
+    {
+     "en": "worth",
+     "pos": "adj",
+     "he": "שווה",
+     "tip": "ווֶרת', th עם נשיפה.",
+     "example": "It's worth the price.",
+     "exampleHe": "זה שווה את המחיר."
+    },
+    {
+     "en": "budget",
+     "pos": "n",
+     "he": "תקציב",
+     "tip": "בּאג'ֶט, הדגש בהתחלה.",
+     "example": "We're on a tight budget.",
+     "exampleHe": "אנחנו בתקציב מצומצם."
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "titleHe": "לימודים",
+   "titleEn": "Learning",
+   "sentence": {
+    "en": "The more I practice, the easier it gets.",
+    "he": "ככל שאני מתרגל יותר, זה נעשה קל יותר.",
+    "tip": "easier it: \"אִיזיֶריט\" ברצף.",
+    "grammar": "The more..., the easier...: שני דברים שמשתנים יחד."
+   },
+   "words": [
+    {
+     "en": "practice",
+     "pos": "v",
+     "he": "לתרגל",
+     "tip": "פּרֶאקטיס, הדגש בהתחלה.",
+     "example": "Practice for ten minutes a day.",
+     "exampleHe": "תרגל עשר דקות ביום."
+    },
+    {
+     "en": "improve",
+     "pos": "v",
+     "he": "להשתפר, לשפר",
+     "tip": "אימפּרוּב, הדגש בסוף.",
+     "example": "Your English has improved.",
+     "exampleHe": "האנגלית שלך השתפרה."
+    },
+    {
+     "en": "mistake",
+     "pos": "n",
+     "he": "טעות",
+     "tip": "מיסטֵייק. אומרים make a mistake.",
+     "example": "Everyone makes mistakes.",
+     "exampleHe": "כולם עושים טעויות."
+    },
+    {
+     "en": "spell",
+     "pos": "v",
+     "he": "לאיית",
+     "tip": "סְפֶּל, בלי \"אֶ\" בהתחלה.",
+     "example": "How do you spell that?",
+     "exampleHe": "איך מאייתים את זה?"
+    },
+    {
+     "en": "mean",
+     "pos": "v",
+     "he": "להתכוון, לציין משמעות",
+     "tip": "מִין, תנועה ארוכה.",
+     "example": "What does this word mean?",
+     "exampleHe": "מה פירוש המילה הזאת?"
+    },
+    {
+     "en": "remember",
+     "pos": "v",
+     "he": "לזכור",
+     "tip": "רימֶמבֶּר, הדגש באמצע.",
+     "example": "I can't remember his name.",
+     "exampleHe": "אני לא מצליח לזכור את השם שלו."
+    },
+    {
+     "en": "fluent",
+     "pos": "adj",
+     "he": "שוטף (בשפה)",
+     "tip": "פלוּאֶנט, הדגש בהתחלה.",
+     "example": "She's fluent in Spanish.",
+     "exampleHe": "היא דוברת ספרדית שוטפת."
+    },
+    {
+     "en": "knowledge",
+     "pos": "n",
+     "he": "ידע",
+     "tip": "נוֹלֶג', ה-k אילמת.",
+     "example": "His knowledge is impressive.",
+     "exampleHe": "הידע שלו מרשים."
+    },
+    {
+     "en": "look up",
+     "pos": "phr",
+     "he": "לחפש (מילה, מידע)",
+     "tip": "לוּקאפּ ברצף אחד.",
+     "example": "Look up the word online.",
+     "exampleHe": "חפש את המילה באינטרנט."
+    },
+    {
+     "en": "exam",
+     "pos": "n",
+     "he": "מבחן",
+     "tip": "אֶגזֶאם, ה-x נשמעת gz.",
+     "example": "I passed the exam!",
+     "exampleHe": "עברתי את המבחן!"
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "titleHe": "דעות ודיון",
+   "titleEn": "Opinions",
+   "sentence": {
+    "en": "I see your point, but I'm not sure I agree.",
+    "he": "אני מבין את הטענה שלך, אבל לא בטוח שאני מסכים.",
+    "tip": "point, but: ה-t נבלעת לפני ה-b.",
+    "grammar": "פתיחה ב-I see your point מרככת חוסר הסכמה."
+   },
+   "words": [
+    {
+     "en": "opinion",
+     "pos": "n",
+     "he": "דעה",
+     "tip": "אֶפּיניֶן, הדגש באמצע.",
+     "example": "In my opinion, it's too late.",
+     "exampleHe": "לדעתי, זה מאוחר מדי."
+    },
+    {
+     "en": "believe",
+     "pos": "v",
+     "he": "להאמין",
+     "tip": "בּילִיב, הדגש בסוף.",
+     "example": "I don't believe it.",
+     "exampleHe": "אני לא מאמין לזה."
+    },
+    {
+     "en": "disagree",
+     "pos": "v",
+     "he": "לא להסכים",
+     "tip": "דיסֶגרִי, הדגש בסוף.",
+     "example": "I completely disagree.",
+     "exampleHe": "אני ממש לא מסכים."
+    },
+    {
+     "en": "probably",
+     "pos": "adv",
+     "he": "כנראה",
+     "tip": "פּרוֹבֶּבּלי, בדיבור מהיר \"פּרוֹבּלי\".",
+     "example": "It's probably true.",
+     "exampleHe": "זה כנראה נכון."
+    },
+    {
+     "en": "argue",
+     "pos": "v",
+     "he": "להתווכח",
+     "tip": "ארגיוּ, הדגש בהתחלה.",
+     "example": "They argue about everything.",
+     "exampleHe": "הם מתווכחים על הכול."
+    },
+    {
+     "en": "reason",
+     "pos": "n",
+     "he": "סיבה",
+     "tip": "רִיזֶן, ה-s נשמעת z.",
+     "example": "What's the reason for that?",
+     "exampleHe": "מה הסיבה לזה?"
+    },
+    {
+     "en": "doubt",
+     "pos": "v",
+     "he": "לפקפק",
+     "tip": "דַאוּט, ה-b אילמת.",
+     "example": "I doubt he'll come.",
+     "exampleHe": "אני בספק אם הוא יבוא."
+    },
+    {
+     "en": "prefer",
+     "pos": "v",
+     "he": "להעדיף",
+     "tip": "פּריפֶר, הדגש בסוף.",
+     "example": "I prefer tea to coffee.",
+     "exampleHe": "אני מעדיף תה על קפה."
+    },
+    {
+     "en": "fair",
+     "pos": "adj",
+     "he": "הוגן",
+     "tip": "פֶר, r רכה בסוף.",
+     "example": "That's not fair.",
+     "exampleHe": "זה לא הוגן."
+    },
+    {
+     "en": "depend",
+     "pos": "v",
+     "he": "להיות תלוי",
+     "tip": "דיפֶּנד. אומרים depend on.",
+     "example": "It depends on the weather.",
+     "exampleHe": "זה תלוי במזג האוויר."
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "titleHe": "תוכניות ומטרות",
+   "titleEn": "Plans and goals",
+   "sentence": {
+    "en": "I'm thinking about starting my own business.",
+    "he": "אני חושב להקים עסק משלי.",
+    "tip": "thinking about: \"ת'ינקינגֶבַּאוּט\" ברצף.",
+    "grammar": "אחרי about הפועל מקבל ing: about starting."
+   },
+   "words": [
+    {
+     "en": "goal",
+     "pos": "n",
+     "he": "מטרה",
+     "tip": "גוֹאוּל, l ברורה.",
+     "example": "My goal is to run a marathon.",
+     "exampleHe": "המטרה שלי היא לרוץ מרתון."
+    },
+    {
+     "en": "achieve",
+     "pos": "v",
+     "he": "להשיג (מטרה)",
+     "tip": "אֶצִ'יב, הדגש בסוף.",
+     "example": "You can achieve a lot in a month.",
+     "exampleHe": "אפשר להשיג הרבה בחודש."
+    },
+    {
+     "en": "decide",
+     "pos": "v",
+     "he": "להחליט",
+     "tip": "דיסַייד, הדגש בסוף.",
+     "example": "We haven't decided yet.",
+     "exampleHe": "עוד לא החלטנו."
+    },
+    {
+     "en": "hope",
+     "pos": "v",
+     "he": "לקוות",
+     "tip": "הוֹאוּפּ, ה-h נשמעת.",
+     "example": "I hope to see you soon.",
+     "exampleHe": "אני מקווה לראות אותך בקרוב."
+    },
+    {
+     "en": "opportunity",
+     "pos": "n",
+     "he": "הזדמנות",
+     "tip": "אוֹפֶּרטוּנֶטי, הדגש על \"טו\".",
+     "example": "It's a great opportunity.",
+     "exampleHe": "זו הזדמנות נהדרת."
+    },
+    {
+     "en": "expect",
+     "pos": "v",
+     "he": "לצפות (שמשהו יקרה)",
+     "tip": "אֶקספֶּקט, הדגש בסוף.",
+     "example": "I didn't expect that.",
+     "exampleHe": "לא ציפיתי לזה."
+    },
+    {
+     "en": "instead",
+     "pos": "adv",
+     "he": "במקום זאת",
+     "tip": "אינסטֶד, הדגש בסוף.",
+     "example": "Let's walk instead.",
+     "exampleHe": "בוא נלך ברגל במקום."
+    },
+    {
+     "en": "give up",
+     "pos": "phr",
+     "he": "לוותר, להתייאש",
+     "tip": "גיבאפּ ברצף אחד.",
+     "example": "Don't give up now.",
+     "exampleHe": "אל תוותר עכשיו."
+    },
+    {
+     "en": "future",
+     "pos": "n",
+     "he": "עתיד",
+     "tip": "פיוּצֶ'ר, ה-t נשמעת צ'.",
+     "example": "Nobody knows the future.",
+     "exampleHe": "אף אחד לא יודע את העתיד."
+    },
+    {
+     "en": "look forward to",
+     "pos": "phr",
+     "he": "לצפות בהתרגשות ל-",
+     "tip": "אחריו שם עצם או ing: look forward to seeing.",
+     "example": "I look forward to the weekend.",
+     "exampleHe": "אני מצפה בהתרגשות לסוף השבוע."
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "titleHe": "לספר סיפור",
+   "titleEn": "Telling a story",
+   "sentence": {
+    "en": "I was walking home when I saw an old friend.",
+    "he": "הלכתי הביתה כשראיתי חבר ותיק.",
+    "tip": "when I saw an: \"וונאייסוֹאֶן\" ברצף.",
+    "grammar": "פעולה נמשכת ב-was walking, ואירוע שקטע אותה ב-saw."
+   },
+   "words": [
+    {
+     "en": "happen",
+     "pos": "v",
+     "he": "לקרות",
+     "tip": "הֶאפֶּן, הדגש בהתחלה.",
+     "example": "What happened to you?",
+     "exampleHe": "מה קרה לך?"
+    },
+    {
+     "en": "suddenly",
+     "pos": "adv",
+     "he": "פתאום",
+     "tip": "סאדֶנלי, הדגש בהתחלה.",
+     "example": "Suddenly, the lights went out.",
+     "exampleHe": "פתאום האורות כבו."
+    },
+    {
+     "en": "childhood",
+     "pos": "n",
+     "he": "ילדות",
+     "tip": "צַ'יילדהוּד, הדגש בהתחלה.",
+     "example": "I had a happy childhood.",
+     "exampleHe": "הייתה לי ילדות שמחה."
+    },
+    {
+     "en": "realize",
+     "pos": "v",
+     "he": "להבין, לקלוט",
+     "tip": "רִיאֶלַייז, הדגש בהתחלה.",
+     "example": "I realized I was wrong.",
+     "exampleHe": "הבנתי שטעיתי."
+    },
+    {
+     "en": "notice",
+     "pos": "v",
+     "he": "לשים לב",
+     "tip": "נוֹאוּטיס, ה-t מתרככת.",
+     "example": "Did you notice anything strange?",
+     "exampleHe": "שמת לב למשהו מוזר?"
+    },
+    {
+     "en": "ago",
+     "pos": "adv",
+     "he": "לפני (זמן)",
+     "tip": "אֶגוֹאוּ. בא אחרי הזמן: two years ago.",
+     "example": "We met ten years ago.",
+     "exampleHe": "נפגשנו לפני עשר שנים."
+    },
+    {
+     "en": "eventually",
+     "pos": "adv",
+     "he": "בסופו של דבר",
+     "tip": "אִיוֶונצ'וּאֶלי. לא \"אולי\", זו מילה דומה בצליל בלבד.",
+     "example": "Eventually, we found the house.",
+     "exampleHe": "בסופו של דבר מצאנו את הבית."
+    },
+    {
+     "en": "laugh",
+     "pos": "v",
+     "he": "לצחוק",
+     "tip": "לֶאף, ה-gh נשמעת f.",
+     "example": "We laughed all evening.",
+     "exampleHe": "צחקנו כל הערב."
+    },
+    {
+     "en": "turn out",
+     "pos": "phr",
+     "he": "להתברר",
+     "tip": "טֶרנַאוּט ברצף אחד.",
+     "example": "It turned out to be easy.",
+     "exampleHe": "התברר שזה קל."
+    },
+    {
+     "en": "memory",
+     "pos": "n",
+     "he": "זיכרון",
+     "tip": "מֶמֶרי, הדגש בהתחלה.",
+     "example": "It's one of my best memories.",
+     "exampleHe": "זה אחד הזיכרונות הכי טובים שלי."
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "titleHe": "בעיות ופתרונות",
+   "titleEn": "Solving problems",
+   "sentence": {
+    "en": "Something's wrong with the heater, it won't turn on.",
+    "he": "משהו לא בסדר עם התנור, הוא לא נדלק.",
+    "tip": "won't נשמע \"ווֹאוּנט\", שונה מ-want.",
+    "grammar": "won't על חפץ פירושו \"מסרב לעבוד\"."
+   },
+   "words": [
+    {
+     "en": "fix",
+     "pos": "v",
+     "he": "לתקן",
+     "tip": "פיקס, קצר.",
+     "example": "Can you fix my bike?",
+     "exampleHe": "תוכל לתקן את האופניים שלי?"
+    },
+    {
+     "en": "broken",
+     "pos": "adj",
+     "he": "שבור, מקולקל",
+     "tip": "בּרוֹאוּקֶן, הדגש בהתחלה.",
+     "example": "The washing machine is broken.",
+     "exampleHe": "מכונת הכביסה מקולקלת."
+    },
+    {
+     "en": "solution",
+     "pos": "n",
+     "he": "פתרון",
+     "tip": "סֶלוּשֶן, הדגש באמצע.",
+     "example": "There's a simple solution.",
+     "exampleHe": "יש פתרון פשוט."
+    },
+    {
+     "en": "cause",
+     "pos": "v",
+     "he": "לגרום",
+     "tip": "קוֹז, z בסוף.",
+     "example": "What caused the fire?",
+     "exampleHe": "מה גרם לשריפה?"
+    },
+    {
+     "en": "figure out",
+     "pos": "phr",
+     "he": "להבין, לפענח",
+     "tip": "פיגיֶרַאוּט ברצף אחד.",
+     "example": "I can't figure out this form.",
+     "exampleHe": "אני לא מצליח להבין את הטופס הזה."
+    },
+    {
+     "en": "replace",
+     "pos": "v",
+     "he": "להחליף",
+     "tip": "ריפּלֵייס, הדגש בסוף.",
+     "example": "We need to replace the lamp.",
+     "exampleHe": "אנחנו צריכים להחליף את המנורה."
+    },
+    {
+     "en": "leak",
+     "pos": "v",
+     "he": "לדלוף",
+     "tip": "לִיק, תנועה ארוכה.",
+     "example": "The roof leaks in winter.",
+     "exampleHe": "הגג דולף בחורף."
+    },
+    {
+     "en": "tool",
+     "pos": "n",
+     "he": "כלי עבודה",
+     "tip": "טוּל, תנועה ארוכה.",
+     "example": "I don't have the right tools.",
+     "exampleHe": "אין לי את הכלים המתאימים."
+    },
+    {
+     "en": "avoid",
+     "pos": "v",
+     "he": "להימנע",
+     "tip": "אֶווֹיד. אחריו ing: avoid driving.",
+     "example": "I avoid driving at night.",
+     "exampleHe": "אני נמנע מנהיגה בלילה."
+    },
+    {
+     "en": "handle",
+     "pos": "v",
+     "he": "לטפל, להתמודד",
+     "tip": "הֶאנדֶל, הדגש בהתחלה.",
+     "example": "I can handle it myself.",
+     "exampleHe": "אני יכול לטפל בזה בעצמי."
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "titleHe": "חדשות וחברה",
+   "titleEn": "News and society",
+   "sentence": {
+    "en": "Have you heard what happened in the news today?",
+    "he": "שמעת מה קרה היום בחדשות?",
+    "tip": "Have you: \"הֶאביוּ\" ברצף.",
+    "grammar": "Have you heard: שאלה על משהו מהעבר שרלוונטי עכשיו."
+   },
+   "words": [
+    {
+     "en": "news",
+     "pos": "n",
+     "he": "חדשות",
+     "tip": "נוּז. תמיד יחיד: the news is good.",
+     "example": "I watched the news last night.",
+     "exampleHe": "ראיתי חדשות אמש."
+    },
+    {
+     "en": "government",
+     "pos": "n",
+     "he": "ממשלה",
+     "tip": "גאבֶרמֶנט, ה-n הראשונה כמעט לא נשמעת.",
+     "example": "The government changed the law.",
+     "exampleHe": "הממשלה שינתה את החוק."
+    },
+    {
+     "en": "law",
+     "pos": "n",
+     "he": "חוק",
+     "tip": "לוֹ, תנועה ארוכה.",
+     "example": "It's against the law.",
+     "exampleHe": "זה נגד החוק."
+    },
+    {
+     "en": "vote",
+     "pos": "v",
+     "he": "להצביע",
+     "tip": "ווֹאוּט, v ברורה.",
+     "example": "Did you vote this year?",
+     "exampleHe": "הצבעת השנה?"
+    },
+    {
+     "en": "environment",
+     "pos": "n",
+     "he": "סביבה",
+     "tip": "אֶנווַיירֶמֶנט, ה-n האמצעית חלשה.",
+     "example": "We must protect the environment.",
+     "exampleHe": "אנחנו חייבים להגן על הסביבה."
+    },
+    {
+     "en": "community",
+     "pos": "n",
+     "he": "קהילה",
+     "tip": "קֶמיוּנֶטי, הדגש על \"מיו\".",
+     "example": "It's a friendly community.",
+     "exampleHe": "זו קהילה ידידותית."
+    },
+    {
+     "en": "increase",
+     "pos": "v",
+     "he": "לעלות, להגדיל",
+     "tip": "אינקרִיס, כפועל הדגש בסוף.",
+     "example": "Prices increased again.",
+     "exampleHe": "המחירים עלו שוב.",
+     "say": "to increase"
+    },
+    {
+     "en": "article",
+     "pos": "n",
+     "he": "כתבה, מאמר",
+     "tip": "ארטיקֶל, הדגש בהתחלה.",
+     "example": "I read an interesting article.",
+     "exampleHe": "קראתי כתבה מעניינת."
+    },
+    {
+     "en": "crime",
+     "pos": "n",
+     "he": "פשע",
+     "tip": "קרַיים, m בסוף.",
+     "example": "Crime is down this year.",
+     "exampleHe": "הפשיעה בירידה השנה."
+    },
+    {
+     "en": "peace",
+     "pos": "n",
+     "he": "שלום",
+     "tip": "פִּיס, נשמע כמו piece.",
+     "example": "Everyone wants peace.",
+     "exampleHe": "כולם רוצים שלום."
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "titleHe": "שיחה חופשית",
+   "titleEn": "Free conversation",
+   "sentence": {
+    "en": "I've learned so much, and I'm just getting started.",
+    "he": "למדתי כל כך הרבה, ואני רק בהתחלה.",
+    "tip": "just getting started: ה-t של just נבלעת.",
+    "grammar": "I've learned: פעולה מהעבר שהתוצאה שלה חשובה עכשיו."
+   },
+   "words": [
+    {
+     "en": "by the way",
+     "pos": "phr",
+     "he": "אגב",
+     "tip": "בַּיידֶווֵיי ברצף, הדגש על way.",
+     "example": "By the way, happy birthday!",
+     "exampleHe": "אגב, יום הולדת שמח!"
+    },
+    {
+     "en": "actually",
+     "pos": "adv",
+     "he": "למעשה, דווקא",
+     "tip": "אֶקצ'וּאֶלי. לא \"אקטואלי\".",
+     "example": "Actually, I changed my mind.",
+     "exampleHe": "למעשה, שיניתי את דעתי."
+    },
+    {
+     "en": "never mind",
+     "pos": "phr",
+     "he": "לא משנה, עזוב",
+     "tip": "נֶבֶר-מַיינד, הדגש על mind.",
+     "example": "Never mind, I found it.",
+     "exampleHe": "לא משנה, מצאתי את זה."
+    },
+    {
+     "en": "make sense",
+     "pos": "phr",
+     "he": "להיות הגיוני",
+     "tip": "מייק-סֶנס, הדגש על sense.",
+     "example": "Does that make sense?",
+     "exampleHe": "זה הגיוני?"
+    },
+    {
+     "en": "kidding",
+     "pos": "v",
+     "he": "להתלוצץ",
+     "tip": "קידינג, ה-d קצרה.",
+     "example": "I'm just kidding.",
+     "exampleHe": "אני סתם צוחק."
+    },
+    {
+     "en": "anyway",
+     "pos": "adv",
+     "he": "בכל מקרה",
+     "tip": "אֶניווֵיי, הדגש בהתחלה.",
+     "example": "Anyway, let's get back to work.",
+     "exampleHe": "בכל מקרה, בוא נחזור לעבודה."
+    },
+    {
+     "en": "catch up",
+     "pos": "phr",
+     "he": "להשלים פערים, להתעדכן",
+     "tip": "קֶאצֶ'פּ ברצף אחד.",
+     "example": "Let's catch up over coffee.",
+     "exampleHe": "בוא נתעדכן על כוס קפה."
+    },
+    {
+     "en": "fair enough",
+     "pos": "phr",
+     "he": "מקובל עליי, הגיוני",
+     "tip": "פֶרינאף ברצף, ה-gh נשמעת f.",
+     "example": "Fair enough, let's try your way.",
+     "exampleHe": "מקובל עליי, ננסה בדרך שלך."
+    },
+    {
+     "en": "appreciate",
+     "pos": "v",
+     "he": "להעריך, להוקיר",
+     "tip": "אֶפּרִישיֵיט, הדגש על \"פרי\".",
+     "example": "I really appreciate your help.",
+     "exampleHe": "אני ממש מעריך את העזרה שלך."
+    },
+    {
+     "en": "take care",
+     "pos": "phr",
+     "he": "שמור על עצמך",
+     "tip": "טייק-קֶר, שני צלילי k מתחברים.",
+     "example": "Take care, see you soon!",
+     "exampleHe": "שמור על עצמך, נתראה בקרוב!"
+    }
+   ]
+  }
+ ]
+}
